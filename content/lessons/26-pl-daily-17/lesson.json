@@ -20,7 +20,28 @@
     "Ile kosztuje wysyłka?",
     "Czy mogę nadać list?"
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.033
+    ],
+    [
+      2.683,
+      4.018
+    ],
+    [
+      4.668,
+      6.134
+    ],
+    [
+      6.784,
+      8.34
+    ],
+    [
+      8.99,
+      10.441
+    ]
+  ],
   "words": [
     "chciałbym",
     "odebrać",

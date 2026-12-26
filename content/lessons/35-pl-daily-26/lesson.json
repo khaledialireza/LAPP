@@ -20,7 +20,28 @@
     "Zespół pracuje nad projektem.",
     "Proszę o aktualne informacje."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.025
+    ],
+    [
+      2.675,
+      3.871
+    ],
+    [
+      4.521,
+      6.537
+    ],
+    [
+      7.187,
+      9.106
+    ],
+    [
+      9.756,
+      11.941
+    ]
+  ],
   "words": [
     "mamy",
     "dzisiaj",

@@ -20,7 +20,28 @@
     "Karta nie działa.",
     "Czy są dodatkowe opłaty?"
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.028
+    ],
+    [
+      2.678,
+      4.199
+    ],
+    [
+      4.849,
+      6.301
+    ],
+    [
+      6.952,
+      7.985
+    ],
+    [
+      8.635,
+      10.417
+    ]
+  ],
   "words": [
     "chciałbym",
     "otworzyć",

@@ -20,7 +20,28 @@
     "Potrzebuję drugiego klucza.",
     "Kiedy mogę się wprowadzić?"
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      1.6
+    ],
+    [
+      2.25,
+      4.061
+    ],
+    [
+      4.711,
+      6.126
+    ],
+    [
+      6.776,
+      8.591
+    ],
+    [
+      9.241,
+      11.029
+    ]
+  ],
   "words": [
     "gdzie",
     "są",

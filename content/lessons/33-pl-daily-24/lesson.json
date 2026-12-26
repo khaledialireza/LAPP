@@ -20,7 +20,28 @@
     "Interesuje mnie praca zdalna.",
     "Mogę zacząć od zaraz."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      1.399
+    ],
+    [
+      2.049,
+      4.324
+    ],
+    [
+      4.974,
+      7.739
+    ],
+    [
+      8.389,
+      10.571
+    ],
+    [
+      11.221,
+      13.1
+    ]
+  ],
   "words": [
     "szukam",
     "pracy",

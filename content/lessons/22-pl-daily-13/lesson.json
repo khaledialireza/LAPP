@@ -20,7 +20,28 @@
     "Jak to stosować?",
     "Gdzie jest apteka całodobowa?"
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      1.61
+    ],
+    [
+      2.26,
+      3.233
+    ],
+    [
+      3.883,
+      5.277
+    ],
+    [
+      5.927,
+      7.175
+    ],
+    [
+      7.825,
+      9.914
+    ]
+  ],
   "words": [
     "boli",
     "mnie",

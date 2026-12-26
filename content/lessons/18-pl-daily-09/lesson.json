@@ -20,7 +20,28 @@
     "Dzisiaj nie mogę.",
     "Do zobaczenia wieczorem."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      1.596
+    ],
+    [
+      2.246,
+      3.924
+    ],
+    [
+      4.574,
+      5.692
+    ],
+    [
+      6.342,
+      7.526
+    ],
+    [
+      8.176,
+      9.616
+    ]
+  ],
   "words": [
     "która",
     "jest",

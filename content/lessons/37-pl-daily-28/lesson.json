@@ -20,7 +20,28 @@
     "Poproszę bilet do Krakowa.",
     "Czy pociąg jest opóźniony?"
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.428
+    ],
+    [
+      3.078,
+      4.889
+    ],
+    [
+      5.539,
+      7.58
+    ],
+    [
+      8.23,
+      10.015
+    ],
+    [
+      10.665,
+      12.328
+    ]
+  ],
   "words": [
     "mam",
     "rezerwację",

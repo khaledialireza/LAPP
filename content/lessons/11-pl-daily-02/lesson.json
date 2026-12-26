@@ -20,7 +20,28 @@
     "Czy może pan powtórzyć?",
     "Bardzo dziękuję za pomoc."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.455
+    ],
+    [
+      3.105,
+      4.416
+    ],
+    [
+      5.066,
+      5.913
+    ],
+    [
+      6.563,
+      7.907
+    ],
+    [
+      8.557,
+      10.361
+    ]
+  ],
   "words": [
     "przepraszam",
     "czy",

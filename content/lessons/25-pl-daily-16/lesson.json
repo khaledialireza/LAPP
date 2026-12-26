@@ -20,7 +20,28 @@
     "Czy brakuje dokumentów?",
     "Proszę o potwierdzenie."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.487
+    ],
+    [
+      3.137,
+      4.658
+    ],
+    [
+      5.308,
+      6.63
+    ],
+    [
+      7.28,
+      8.824
+    ],
+    [
+      9.474,
+      10.973
+    ]
+  ],
   "words": [
     "chciałbym",
     "sprawdzić",

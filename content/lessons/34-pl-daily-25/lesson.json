@@ -20,7 +20,28 @@
     "Mam doświadczenie w pracy zespołowej.",
     "Dziękuję za rozmowę."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.39
+    ],
+    [
+      3.04,
+      4.578
+    ],
+    [
+      5.228,
+      6.816
+    ],
+    [
+      7.466,
+      9.87
+    ],
+    [
+      10.521,
+      12.036
+    ]
+  ],
   "words": [
     "jakie",
     "są",

@@ -20,7 +20,28 @@
     "Lubię spędzać czas z przyjaciółmi.",
     "Co robisz w weekend?"
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      1.642
+    ],
+    [
+      2.292,
+      3.822
+    ],
+    [
+      4.473,
+      5.672
+    ],
+    [
+      6.322,
+      8.714
+    ],
+    [
+      9.364,
+      10.67
+    ]
+  ],
   "words": [
     "to",
     "jest",

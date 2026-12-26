@@ -20,7 +20,28 @@
     "Chcę lepiej mówić po polsku.",
     "Będę się uczyć codziennie."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      1.804
+    ],
+    [
+      2.454,
+      3.906
+    ],
+    [
+      4.556,
+      6.408
+    ],
+    [
+      7.058,
+      8.832
+    ],
+    [
+      9.482,
+      11.566
+    ]
+  ],
   "words": [
     "wczoraj",
     "byłem",

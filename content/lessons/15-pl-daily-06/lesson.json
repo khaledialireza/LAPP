@@ -20,7 +20,28 @@
     "Czy jest coś tańszego?",
     "Ile kosztuje kilogram jabłek?"
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.2
+    ],
+    [
+      2.85,
+      4.199
+    ],
+    [
+      4.849,
+      6.207
+    ],
+    [
+      6.857,
+      8.378
+    ],
+    [
+      9.028,
+      11.187
+    ]
+  ],
   "words": [
     "to",
     "kosztuje",

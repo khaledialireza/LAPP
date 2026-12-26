@@ -20,7 +20,28 @@
     "Czy mogę oddzwonić później?",
     "Dziękuję za telefon."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.525
+    ],
+    [
+      3.175,
+      4.573
+    ],
+    [
+      5.223,
+      6.551
+    ],
+    [
+      7.2,
+      9.128
+    ],
+    [
+      9.778,
+      11.139
+    ]
+  ],
   "words": [
     "czy",
     "rozmawiam",

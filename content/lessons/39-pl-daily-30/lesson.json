@@ -20,7 +20,28 @@
     "Jak mogę powiedzieć to inaczej?",
     "Dziękuję za cierpliwość i pomoc."
   ],
-  "timings": [],
+  "timings": [
+    [
+      0.4,
+      2.365
+    ],
+    [
+      3.015,
+      5.7
+    ],
+    [
+      6.35,
+      7.771
+    ],
+    [
+      8.421,
+      10.683
+    ],
+    [
+      11.333,
+      13.796
+    ]
+  ],
   "words": [
     "czy",
     "możemy",
