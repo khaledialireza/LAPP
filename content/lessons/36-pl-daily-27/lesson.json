@@ -1,0 +1,186 @@
+{
+  "id": 36,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Rozmowa telefoniczna",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Czy rozmawiam z panem Kowalskim?",
+    "Nie słyszę pana dobrze.",
+    "Proszę mówić wolniej.",
+    "Czy mogę oddzwonić później?",
+    "Dziękuję za telefon."
+  ],
+  "transcript": [
+    "Czy rozmawiam z panem Kowalskim?",
+    "Nie słyszę pana dobrze.",
+    "Proszę mówić wolniej.",
+    "Czy mogę oddzwonić później?",
+    "Dziękuję za telefon."
+  ],
+  "timings": [
+    [
+      0.4,
+      2.525
+    ],
+    [
+      3.175,
+      4.573
+    ],
+    [
+      5.223,
+      6.551
+    ],
+    [
+      7.2,
+      9.128
+    ],
+    [
+      9.778,
+      11.139
+    ]
+  ],
+  "words": [
+    "czy",
+    "rozmawiam",
+    "z",
+    "panem",
+    "kowalskim",
+    "nie",
+    "słyszę",
+    "pana",
+    "dobrze",
+    "proszę",
+    "mówić",
+    "wolniej",
+    "mogę",
+    "oddzwonić",
+    "później",
+    "dziękuję",
+    "za",
+    "telefon"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 27,
+    "groups": [
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "rozmawiam",
+          "pl": "rozmawiam"
+        },
+        {
+          "key": "z",
+          "pl": "z"
+        },
+        {
+          "key": "panem",
+          "pl": "panem"
+        },
+        {
+          "key": "kowalskim",
+          "pl": "Kowalskim"
+        }
+      ],
+      [
+        {
+          "key": "nie",
+          "pl": "Nie"
+        },
+        {
+          "key": "słyszę",
+          "pl": "słyszę"
+        },
+        {
+          "key": "pana",
+          "pl": "pana"
+        },
+        {
+          "key": "dobrze",
+          "pl": "dobrze"
+        }
+      ],
+      [
+        {
+          "key": "proszę",
+          "pl": "Proszę"
+        },
+        {
+          "key": "mówić",
+          "pl": "mówić"
+        },
+        {
+          "key": "wolniej",
+          "pl": "wolniej"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "oddzwonić",
+          "pl": "oddzwonić"
+        },
+        {
+          "key": "później",
+          "pl": "później"
+        }
+      ],
+      [
+        {
+          "key": "dziękuję",
+          "pl": "Dziękuję"
+        },
+        {
+          "key": "za",
+          "pl": "za"
+        },
+        {
+          "key": "telefon",
+          "pl": "telefon"
+        }
+      ]
+    ],
+    "clips": {
+      "Czy rozmawiam z panem Kowalskim?": "1875e1581b11ad0792f8.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "rozmawiam": "332b0849415e89c48503.mp3",
+      "z": "594e519ae499312b2943.mp3",
+      "panem": "62e625ac0d6564e006f7.mp3",
+      "Kowalskim": "9578ec10bc3c1a304a10.mp3",
+      "Nie słyszę pana dobrze.": "d59322a56d0f688cd2a7.mp3",
+      "Nie": "cd5b158f21b7588b4e9c.mp3",
+      "słyszę": "92b0db8b568e76b2dce8.mp3",
+      "pana": "80009b60ad1b56ae5e0c.mp3",
+      "dobrze": "bd79ed1281774289d2ac.mp3",
+      "Proszę mówić wolniej.": "f0158f404a959448fa36.mp3",
+      "Proszę": "95bf10f019f3c186e77c.mp3",
+      "mówić": "f4e91c45fde1539e12e5.mp3",
+      "wolniej": "586d2a9c2d3d30ed441b.mp3",
+      "Czy mogę oddzwonić później?": "00791f60b6f481b1f8fe.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "oddzwonić": "d0390dadb594ded19a4a.mp3",
+      "później": "0857eca37625d46fc357.mp3",
+      "Dziękuję za telefon.": "e60966289cd19af860bd.mp3",
+      "Dziękuję": "c9b9c6a21fb554856940.mp3",
+      "za": "3c42d9ac9807bbf91745.mp3",
+      "telefon": "b7367edaa7bb67576460.mp3"
+    }
+  }
+}

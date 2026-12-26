@@ -1,0 +1,198 @@
+{
+  "id": 23,
+  "course": "pl",
+  "type": "lesson",
+  "title": "U lekarza",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Chciałbym umówić się na wizytę.",
+    "Mam numer PESEL.",
+    "Czy muszę mieć skierowanie?",
+    "Od kiedy pan choruje?",
+    "Źle się czuję."
+  ],
+  "transcript": [
+    "Chciałbym umówić się na wizytę.",
+    "Mam numer PESEL.",
+    "Czy muszę mieć skierowanie?",
+    "Od kiedy pan choruje?",
+    "Źle się czuję."
+  ],
+  "timings": [
+    [
+      0.4,
+      2.561
+    ],
+    [
+      3.211,
+      4.627
+    ],
+    [
+      5.277,
+      6.924
+    ],
+    [
+      7.574,
+      8.972
+    ],
+    [
+      9.622,
+      10.964
+    ]
+  ],
+  "words": [
+    "chciałbym",
+    "umówić",
+    "się",
+    "na",
+    "wizytę",
+    "umówić się",
+    "mam",
+    "numer",
+    "pesel",
+    "czy",
+    "muszę",
+    "mieć",
+    "skierowanie",
+    "od",
+    "kiedy",
+    "pan",
+    "choruje",
+    "źle",
+    "czuję",
+    "źle się czuję"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 14,
+    "groups": [
+      [
+        {
+          "key": "chciałbym",
+          "pl": "Chciałbym"
+        },
+        {
+          "key": "umówić",
+          "pl": "umówić"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "na",
+          "pl": "na"
+        },
+        {
+          "key": "wizytę",
+          "pl": "wizytę"
+        },
+        {
+          "key": "umówić się",
+          "pl": "umówić się"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "numer",
+          "pl": "numer"
+        },
+        {
+          "key": "pesel",
+          "pl": "PESEL"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "muszę",
+          "pl": "muszę"
+        },
+        {
+          "key": "mieć",
+          "pl": "mieć"
+        },
+        {
+          "key": "skierowanie",
+          "pl": "skierowanie"
+        }
+      ],
+      [
+        {
+          "key": "od",
+          "pl": "Od"
+        },
+        {
+          "key": "kiedy",
+          "pl": "kiedy"
+        },
+        {
+          "key": "pan",
+          "pl": "pan"
+        },
+        {
+          "key": "choruje",
+          "pl": "choruje"
+        }
+      ],
+      [
+        {
+          "key": "źle",
+          "pl": "Źle"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "czuję",
+          "pl": "czuję"
+        },
+        {
+          "key": "źle się czuję",
+          "pl": "źle się czuję"
+        }
+      ]
+    ],
+    "clips": {
+      "Chciałbym umówić się na wizytę.": "89ac05819532a6f0657b.mp3",
+      "Chciałbym": "82276d428e0be67281d6.mp3",
+      "umówić": "4cdb75577317736a7e11.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "na": "3d9fc4bde7ceef058d65.mp3",
+      "wizytę": "570e94d24b24b5868dbc.mp3",
+      "umówić się": "fa8872ca05aa48f67589.mp3",
+      "Mam numer PESEL.": "00e61a77d0ba590a85cc.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "numer": "bc6955218fef27fc1455.mp3",
+      "PESEL": "3153e09817e92aa4b54f.mp3",
+      "Czy muszę mieć skierowanie?": "8bbed4f638e38ae57bc6.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "muszę": "4d29eec42885efe7e285.mp3",
+      "mieć": "fb44b666612bfbf8dc46.mp3",
+      "skierowanie": "8925d0979d741745e787.mp3",
+      "Od kiedy pan choruje?": "6b282b5c1f4c8245e1b2.mp3",
+      "Od": "32f30ea0e83c41a331c4.mp3",
+      "kiedy": "89af64ad0115d210438b.mp3",
+      "pan": "00e37ffae0562ab6818d.mp3",
+      "choruje": "97d77d85f6e425355d61.mp3",
+      "Źle się czuję.": "75f0e7797b0f4e06f001.mp3",
+      "Źle": "17217194d4b3517bac20.mp3",
+      "czuję": "6b13c84400b12662f8bd.mp3",
+      "źle się czuję": "23f7ac861ca558af26c0.mp3"
+    }
+  }
+}

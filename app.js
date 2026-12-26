@@ -68,13 +68,15 @@
   const toast = msg => K.toast(msg, { plain: true, kind: "info", ms: 2200 });
 
   function speak(text) {
+    if (COURSE.code === "pl" && window.PolishDaily?.playNative(text, LESSONS, { rate: SPEEDS[state.speed], player, onError: () => toast(t("audioMissing")) })) return;
     if (!("speechSynthesis" in window)) return toast(t("noTts"));
     K.speak(text.replace(/[*"]/g, ""), { lang: COURSE.speech, rate: SPEEDS[state.speed] * 0.95 });
   }
 
   /* ---------- Navigation ---------- */
   function go(id) {
-    $$(".screen").forEach(s => s.classList.toggle("active", s.id === id));
+    if (COURSE.code === "pl" && id !== "lesson") window.PolishDaily?.stop();
+    $(".screen").forEach(s => s.classList.toggle("active", s.id === id));
     // the lesson page opens from the home tile, so home stays lit
     const tab = id === "lesson" || id === "library" ? "home" : id;
     $$(".nav button").forEach(b => b.classList.toggle("on", b.dataset.go === tab));
@@ -126,6 +128,8 @@
   }
   function setLesson(i) {
     if (i < 0 || i >= LESSONS.length) return toast(t("moreLessonsSoon"));
+    if (window.PolishDaily?.isDaily(LESSONS[i]) && !PolishDaily.canOpen(LESSONS[i], LESSONS, store)) { toast(I18N.lang === "fa" ? "ابتدا درس روز قبل را کامل کن." : "Complete the previous day first."); return false; }
+    if (COURSE.code === "pl") window.PolishDaily?.stop();
     // a Plus lesson for someone on the free plan: offer Plus instead
     if (!Account.canOpen(LESSONS[i])) { Account.paywall(LESSONS[i]); return false; }
     state.idx = i; store.set("lesson", i);
@@ -169,7 +173,7 @@
     bgvSet(L);
     const story = L.type === "story";
     $("#lyTitle").textContent = story ? t("story") : cat(L) === "talk" ? t("talk") : t("dialog");
-    $("#lySrc").textContent = cat(L) !== "lesson" ? `${L.title} · ${L.level}` : "Daily German Talk";
+    $("#lySrc").textContent = cat(L) !== "lesson" || COURSE.code !== "de" ? `${L.title} · ${L.level}` : "Daily German Talk";
 
     // audio: every lesson and story remembers where you stopped
     player.src = L.audio; player.playbackRate = SPEEDS[state.speed];
@@ -182,7 +186,7 @@
   }
 
   let curLine = 0;
-  const cleanWord = tok => tok.replace(/^[^A-Za-zÄÖÜäöüßé]+|[^A-Za-zÄÖÜäöüßé'-]+$/g, "");
+  const cleanWord = tok => tok.replace(/^[^\p{L}\p{M}]+|[^\p{L}\p{M}'-]+$/gu, "");
   const wordHtml = text => text.split(/(\s+)/).map(tok => {
     const w = cleanWord(tok);
     if (!w) return esc(tok);
@@ -375,7 +379,7 @@
   const plGet = () => ({ order: [], off: [], mode: "mine", sleep: 0, speed: 2, tr: true, gap: 0, pos: null, ...store.get("pl", {}) });
   const plSet = v => store.set("pl", v);
   // stories are in the playlist unless switched off; lesson dialogs only when switched on
-  const plItems = () => [...LESSONS.filter(isStory), ...LESSONS.filter(x => !isStory(x))];
+  const plItems = () => [...LESSONS.filter(isStory), ...LESSONS.filter(x => !isStory(x))].filter(L => !window.PolishDaily?.isDaily(L) || PolishDaily.canOpen(L, LESSONS, store));
   const plSel = (pl, id) => isStory(LESSONS.find(x => x.id === id)) ? !pl.off.includes(id) : (pl.dOn || []).includes(id);
   function plOrdered(pl) {
     const ids = plItems().map(L => L.id);
@@ -451,7 +455,7 @@
   function playStory(qi, at) {
     const id = night.queue[qi], i = LESSONS.findIndex(x => x.id === id); if (i < 0) return;
     night.qi = qi; night.gapDone = -1;
-    if (i !== state.idx) setLesson(i);
+    if (i !== state.idx && setLesson(i) === false) return;
     night.shown = -1;
     const start = () => { player.currentTime = at || 0; showNow(Math.max(0, lineAt(at || 0))); player.play().catch(() => toast(t("playFailed"))); };
     player.readyState >= 1 ? start() : player.addEventListener("loadedmetadata", start, { once: true });
@@ -523,7 +527,7 @@
     $$(".js-speed").forEach(e => e.textContent = label);
   }
   const setIcons = () => $$(".ico-play").forEach(s => s.innerHTML = player.paused ? PLAY : PAUSE);
-  player.addEventListener("play", setIcons);
+  player.addEventListener("play", () => { if (COURSE.code === "pl") window.PolishDaily?.stop(); setIcons(); });
   player.addEventListener("pause", setIcons);
   player.addEventListener("loadedmetadata", () => $$(".tDur").forEach(e => e.textContent = fmt(player.duration)));
   player.addEventListener("error", () => toast(t("audioMissing")));
@@ -563,7 +567,7 @@
   function buildVocab() {
     const L = LESSONS[state.idx];
     const keys = state.vscope === "all"
-      ? [...new Set(LESSONS.flatMap(x => x === L ? lessonKeys(x, lines) : (x.words || [])))]
+      ? [...new Set(LESSONS.filter(x => !window.PolishDaily?.isDaily(x) || PolishDaily.canOpen(x, LESSONS, store)).flatMap(x => x === L ? lessonKeys(x, lines) : (x.words || [])))]
       : lessonKeys(L, lines);
     vocabList = keys.map(vocabEntry).filter(Boolean);
   }
@@ -1190,13 +1194,13 @@
   function scopePool() {
     const sc = prScope(), L = LESSONS[state.idx];
     if (sc === "lesson") return [state.idx];
-    return LESSONS.map((x, i) => i).filter(i => sc === "all" || LESSONS[i].level === L.level);
+    return LESSONS.map((x, i) => i).filter(i => (!window.PolishDaily?.isDaily(LESSONS[i]) || PolishDaily.canOpen(LESSONS[i], LESSONS, store)) && (sc === "all" || LESSONS[i].level === L.level));
   }
   // with a wider scope, each session takes a lesson from the pool (the least practised first)
   function scopeLesson() {
     const pool = scopePool(); if (pool.length < 2) return;
     const i = pool.map(i => [lessonPct(i) + Math.random() * 15, i]).sort((a, b) => a[0] - b[0])[0][1];
-    if (i !== state.idx) { setLesson(i); toast(`${lsCode(i)} · ${LESSONS[i].title}`); }
+    if (i !== state.idx) { if (setLesson(i) === false) return; toast(`${lsCode(i)} · ${LESSONS[i].title}`); }
   }
   function renderHub() {
     const L = LESSONS[state.idx], sc = prScope();
@@ -1708,7 +1712,8 @@
     const n = 10 + Math.floor(Math.random() * 6), nFc = 2 + Math.floor(Math.random() * 2);
     const byType = {}; shuffleArr(ex.list).forEach(e => (byType[e.type] ||= []).push(e));
     const picks = []; let t = 0; const types = Object.keys(byType);
-    while (picks.length < n - nFc && types.length) { const arr = byType[types[t++ % types.length]]; if (arr.length) picks.push({ kind: "ex", id: arr.pop().id }); }
+    // A micro-lesson can have fewer exercises than the target: stop when its pool is exhausted.
+    while (picks.length < n - nFc && types.some(k => byType[k].length)) { const arr = byType[types[t++ % types.length]]; if (arr.length) picks.push({ kind: "ex", id: arr.pop().id }); }
     for (let k = 0; k < nFc; k++) picks.push({ kind: "fc" });
     Object.assign(exam, { active: true, items: shuffleArr(picks), k: -1, right: 0 });
     $("#pView").classList.add("exam");
@@ -1752,6 +1757,7 @@
     if (!w) return undefined;
     const hit = x => dictIdx[x] || dictIdx[x.toLowerCase()];
     if (hit(w)) return hit(w);
+    if (COURSE.code === "pl") return undefined;
     // inflected adjectives, articles and nouns: tolles → toll, Freunden → Freund, keinen → kein
     for (const end of ["en", "em", "er", "es", "e", "n", "s"]) if (w.length > end.length + 2 && w.endsWith(end) && hit(w.slice(0, -end.length))) return hit(w.slice(0, -end.length));
     return undefined;
@@ -1922,7 +1928,7 @@
       { ic: "🏁", de: t("examTitle"), sub: tf("lsStepBest", { b: exb != null ? exb + "%" : "—" }), f: best(exb), go: () => { practiceOpen("exam"); } }
     ];
   }
-  const lessonPct = (i = state.idx) => { if (store.get("done", []).includes(LESSONS[i].id)) return 100; const st = lessonSteps(i); return Math.round(st.reduce((a, x) => a + x.f, 0) / st.length * 100); };
+  const lessonPct = (i = state.idx) => { if (window.PolishDaily?.isDaily(LESSONS[i])) return PolishDaily.progress(LESSONS[i], store); if (store.get("done", []).includes(LESSONS[i].id)) return 100; const st = lessonSteps(i); return Math.round(st.reduce((a, x) => a + x.f, 0) / st.length * 100); };
   const overallPct = () => Math.round(LESSONS.reduce((a, x, i) => a + lessonPct(i), 0) / (LESSONS.length || 1));
   function renderLesson() {
     const L = LESSONS[state.idx]; if (!L) return;
@@ -1935,6 +1941,18 @@
       <div class="ls-overall"><span>${t("lsOverall")}</span><b>${overallPct()}%</b></div>
       <div class="ls-lessons">${LESSONS.map((x, j) => cat(x) !== cat(L) ? "" : `<button class="chip5 lchip ${j === state.idx ? "on" : ""}" data-lesson="${j - state.idx}"><span>${lsCode(j)}</span><i style="--p:${lessonPct(j)}%"></i><small>${lessonPct(j)}%</small></button>`).join("")}<button class="chip5 lchip" data-go="library">📚 ${t("library")}</button></div>`;
     $("#lsHero").classList.toggle("story", isStory(L));
+    const isDaily = !!window.PolishDaily?.isDaily(L);
+    $("#lesson").classList.toggle("pl-daily-mode", isDaily);
+    $("#plDaily").hidden = !isDaily;
+    if (isDaily) {
+      PolishDaily.mount($("#plDaily"), { lesson: L, lessons: LESSONS, store, player, toast,
+        onChange: () => { renderProgress(); renderLesson(); },
+        onKnown: key => { state.known.add(key); store.set("known", [...state.known]); },
+        onActivity: () => logDay("x", 1),
+        onNext: () => { const i = LESSONS.findIndex(x => PolishDaily.isDaily(x) && x.daily.day === L.daily.day + 1); if (i >= 0 && setLesson(i) !== false) go("lesson"); }
+      });
+      return;
+    }
     $("#lsPath").innerHTML = steps.map((s, i) => { const st = s.f >= 1 ? "done" : i === cur ? "cur" : "todo";
       return `<button class="step ${st}" data-step="${i}"><span class="ic">${st === "done" ? "✓" : s.ic}</span><span class="tx"><b>${i + 1}. ${s.de}</b><small class="fa">${esc(s.sub)}</small><span class="sbar"><i style="width:${Math.round(s.f * 100)}%"></i></span></span><span class="go">${st === "done" ? "✓" : st === "cur" ? t("nextBtn") : t("start")}</span></button>`; }).join("");
     $("#lsPathN").textContent = `${steps.filter(s => s.f >= 1).length} / ${steps.length}`;
@@ -2011,7 +2029,7 @@
         <div class="tx"><b>${esc(x.L.title)}</b><span class="fa">${esc(TR.title)}</span>
           <span class="mt"><span class="lv">${esc(x.L.level)}</span>${m ? `<span>${tf("minN", { n: m })}</span>` : ""}<span>${tf("sentN", { n: libLines(x.L) })}</span>${x.L.words ? `<span>${tf("nWords", { n: x.L.words.length })}</span>` : ""}</span>
           <span class="pb"><i style="width:${x.p}%"></i></span></div>
-        ${Account.isLocked(x.L) && !Account.isPlus ? `<span class="st lock" title="Plus">🔒</span>` : st}<button class="more" data-more="${x.i}" aria-label="${t("more")}">⋯</button></div>`; };
+        ${(window.PolishDaily?.isDaily(x.L) && !PolishDaily.canOpen(x.L, LESSONS, store)) ? `<span class="st lock" title="Complete previous day">🔒</span>` : Account.isLocked(x.L) && !Account.isPlus ? `<span class="st lock" title="Plus">🔒</span>` : st}<button class="more" data-more="${x.i}" aria-label="${t("more")}">⋯</button></div>`; };
     const groups = lib.sort !== "order" ? [["", items]] : [
       [t("inProgress"), items.filter(x => x.p > 0 && x.p < 100)],
       [t("notStarted"), items.filter(x => x.p === 0)],
@@ -2030,10 +2048,11 @@
   let libPress = 0, libLong = false;
   function libMenu(i, anchor) {
     const L = LESSONS[i], done = store.get("done", []).includes(L.id), r = anchor.getBoundingClientRect(), box = $("#library").getBoundingClientRect();
+    if (window.PolishDaily?.isDaily(L) && !PolishDaily.canOpen(L, LESSONS, store)) { toast(I18N.lang === "fa" ? "ابتدا درس روز قبل را کامل کن." : "Complete the previous day first."); return; }
     $("#libMenu").innerHTML = `<div class="lm-h"><b>${lsCode(i)} · ${esc(L.title)}</b></div>
       <button data-m="play">▶︎ ${lessonPct(i) > 0 ? t("resume") : t("listen")}</button>
       <button data-m="open">☰ ${t("overview")}</button>
-      <button data-m="done">${done ? "○ " + t("markUndone") : "✓ " + t("markDone")}</button>
+      ${window.PolishDaily?.isDaily(L) ? "" : `<button data-m="done">${done ? "○ " + t("markUndone") : "✓ " + t("markDone")}</button>`}
       <button data-m="restart">↺ ${t("restart")}</button>
       <button data-m="reset" class="red">${t("resetLs")}</button>`;
     $("#libMenu").dataset.i = i;
@@ -2044,6 +2063,7 @@
   const libMenuClose = () => { $("#libBack").hidden = true; $("#libMenu").hidden = true; };
   $("#libBack").onclick = libMenuClose;
   function libReset(L) {
+    if (window.PolishDaily?.isDaily(L)) PolishDaily.reset(L, store);
     const id = L.id;
     ["heard", "phr", "exam", "dlg", "fs", "ex"].forEach(k => { try { localStorage.removeItem(COURSE.prefix + k + id); } catch {} });
     try { localStorage.removeItem(COURSE.prefix + "ex" + id + ":i"); } catch {}
@@ -2052,8 +2072,8 @@
   $("#libMenu").addEventListener("click", e => {
     const b = e.target.closest("[data-m]"); if (!b) return;
     const i = Number($("#libMenu").dataset.i), L = LESSONS[i], m = b.dataset.m; libMenuClose();
-    if (m === "play" || m === "restart") { if (i !== state.idx) setLesson(i); if (m === "restart") { player.currentTime = 0; showNow(0); } go("audio"); player.play().catch(() => {}); }
-    if (m === "open") { if (i !== state.idx) setLesson(i); go("lesson"); }
+    if (m === "play" || m === "restart") { if (i !== state.idx && setLesson(i) === false) return; if (m === "restart") { player.currentTime = 0; showNow(0); } go("audio"); player.play().catch(() => {}); }
+    if (m === "open") { if (i !== state.idx && setLesson(i) === false) return; go("lesson"); }
     if (m === "done") { const d = store.get("done", []); store.set("done", d.includes(L.id) ? d.filter(x => x !== L.id) : [...d, L.id]); renderLibrary(); renderProgress?.(); }
     if (m === "reset" && confirm(tf("resetLsQ", { c: lsName(i) }))) { libReset(L); if (i === state.idx) setLesson(i); renderLibrary(); }
   });
@@ -2087,7 +2107,7 @@
   Course.paint(); Course.ask();
 
   setSpeed(state.speed);
-  if (LESSONS.length) setLesson(Account.canOpen(LESSONS[state.idx]) ? state.idx : Math.max(0, LESSONS.findIndex(L => Account.canOpen(L))));
+  if (LESSONS.length) { const available = L => Account.canOpen(L) && (!window.PolishDaily?.isDaily(L) || PolishDaily.canOpen(L, LESSONS, store)); setLesson(available(LESSONS[state.idx]) ? state.idx : Math.max(0, LESSONS.findIndex(available))); }
   const start = location.hash.slice(1);
   go(start && document.getElementById(start)?.classList.contains("screen") ? start : "home");
 })();

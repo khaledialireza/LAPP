@@ -1,0 +1,188 @@
+{
+  "id": 12,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Przedstawianie się",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Jestem z Iranu.",
+    "Mieszkam w Polsce.",
+    "Mówię po angielsku.",
+    "Uczę się polskiego.",
+    "Miło mi pana poznać."
+  ],
+  "transcript": [
+    "Jestem z Iranu.",
+    "Mieszkam w Polsce.",
+    "Mówię po angielsku.",
+    "Uczę się polskiego.",
+    "Miło mi pana poznać."
+  ],
+  "timings": [
+    [
+      0.4,
+      1.682
+    ],
+    [
+      2.332,
+      3.7
+    ],
+    [
+      4.35,
+      5.736
+    ],
+    [
+      6.386,
+      7.944
+    ],
+    [
+      8.595,
+      10.086
+    ]
+  ],
+  "words": [
+    "jestem",
+    "z",
+    "iranu",
+    "mieszkam",
+    "w",
+    "polsce",
+    "mówię",
+    "po",
+    "angielsku",
+    "po angielsku",
+    "uczę",
+    "się",
+    "polskiego",
+    "uczę się",
+    "miło",
+    "mi",
+    "pana",
+    "poznać",
+    "miło mi"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 3,
+    "groups": [
+      [
+        {
+          "key": "jestem",
+          "pl": "Jestem"
+        },
+        {
+          "key": "z",
+          "pl": "z"
+        },
+        {
+          "key": "iranu",
+          "pl": "Iranu"
+        }
+      ],
+      [
+        {
+          "key": "mieszkam",
+          "pl": "Mieszkam"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "polsce",
+          "pl": "Polsce"
+        }
+      ],
+      [
+        {
+          "key": "mówię",
+          "pl": "Mówię"
+        },
+        {
+          "key": "po",
+          "pl": "po"
+        },
+        {
+          "key": "angielsku",
+          "pl": "angielsku"
+        },
+        {
+          "key": "po angielsku",
+          "pl": "po angielsku"
+        }
+      ],
+      [
+        {
+          "key": "uczę",
+          "pl": "Uczę"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "polskiego",
+          "pl": "polskiego"
+        },
+        {
+          "key": "uczę się",
+          "pl": "uczę się"
+        }
+      ],
+      [
+        {
+          "key": "miło",
+          "pl": "Miło"
+        },
+        {
+          "key": "mi",
+          "pl": "mi"
+        },
+        {
+          "key": "pana",
+          "pl": "pana"
+        },
+        {
+          "key": "poznać",
+          "pl": "poznać"
+        },
+        {
+          "key": "miło mi",
+          "pl": "Miło mi"
+        }
+      ]
+    ],
+    "clips": {
+      "Jestem z Iranu.": "dde413060d0771e638fe.mp3",
+      "Jestem": "5a07cb5e1d03dc27c348.mp3",
+      "z": "594e519ae499312b2943.mp3",
+      "Iranu": "b3c7a711e73b775ce8d8.mp3",
+      "Mieszkam w Polsce.": "5ef6bfaf719b8938da98.mp3",
+      "Mieszkam": "a8afc5c4710923441ac3.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "Polsce": "9861acef6fb7e19cf666.mp3",
+      "Mówię po angielsku.": "134fbc49bae6828241e4.mp3",
+      "Mówię": "13c4b9a708b748d7978a.mp3",
+      "po": "6199aecf23aba7e87b2d.mp3",
+      "angielsku": "927f631a3fde300660af.mp3",
+      "po angielsku": "6e5bd1ff1841f8ee063c.mp3",
+      "Uczę się polskiego.": "89be8825bb6eb4a60807.mp3",
+      "Uczę": "6fba19180d630a8a9ea0.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "polskiego": "3735c1f4fb0158871dea.mp3",
+      "uczę się": "f18d91ef1d62bd5c9db8.mp3",
+      "Miło mi pana poznać.": "32fb234b98164a388a03.mp3",
+      "Miło": "93b7f3f7b87791b0054e.mp3",
+      "mi": "eee1c1ade6525d246318.mp3",
+      "pana": "80009b60ad1b56ae5e0c.mp3",
+      "poznać": "35bba8f3cdd9654b031e.mp3",
+      "Miło mi": "a1a4b13d1012619ddbf8.mp3"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": 35,
+  "course": "pl",
+  "type": "lesson",
+  "title": "W pracy",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Mamy dzisiaj spotkanie.",
+    "Kiedy jest termin?",
+    "Musimy ustalić priorytety.",
+    "Zespół pracuje nad projektem.",
+    "Proszę o aktualne informacje."
+  ],
+  "transcript": [
+    "Mamy dzisiaj spotkanie.",
+    "Kiedy jest termin?",
+    "Musimy ustalić priorytety.",
+    "Zespół pracuje nad projektem.",
+    "Proszę o aktualne informacje."
+  ],
+  "timings": [
+    [
+      0.4,
+      2.025
+    ],
+    [
+      2.675,
+      3.871
+    ],
+    [
+      4.521,
+      6.537
+    ],
+    [
+      7.187,
+      9.106
+    ],
+    [
+      9.756,
+      11.941
+    ]
+  ],
+  "words": [
+    "mamy",
+    "dzisiaj",
+    "spotkanie",
+    "kiedy",
+    "jest",
+    "termin",
+    "musimy",
+    "ustalić",
+    "priorytety",
+    "zespół",
+    "pracuje",
+    "nad",
+    "projektem",
+    "proszę",
+    "o",
+    "aktualne",
+    "informacje"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 26,
+    "groups": [
+      [
+        {
+          "key": "mamy",
+          "pl": "Mamy"
+        },
+        {
+          "key": "dzisiaj",
+          "pl": "dzisiaj"
+        },
+        {
+          "key": "spotkanie",
+          "pl": "spotkanie"
+        }
+      ],
+      [
+        {
+          "key": "kiedy",
+          "pl": "Kiedy"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "termin",
+          "pl": "termin"
+        }
+      ],
+      [
+        {
+          "key": "musimy",
+          "pl": "Musimy"
+        },
+        {
+          "key": "ustalić",
+          "pl": "ustalić"
+        },
+        {
+          "key": "priorytety",
+          "pl": "priorytety"
+        }
+      ],
+      [
+        {
+          "key": "zespół",
+          "pl": "Zespół"
+        },
+        {
+          "key": "pracuje",
+          "pl": "pracuje"
+        },
+        {
+          "key": "nad",
+          "pl": "nad"
+        },
+        {
+          "key": "projektem",
+          "pl": "projektem"
+        }
+      ],
+      [
+        {
+          "key": "proszę",
+          "pl": "Proszę"
+        },
+        {
+          "key": "o",
+          "pl": "o"
+        },
+        {
+          "key": "aktualne",
+          "pl": "aktualne"
+        },
+        {
+          "key": "informacje",
+          "pl": "informacje"
+        }
+      ]
+    ],
+    "clips": {
+      "Mamy dzisiaj spotkanie.": "98ed705ccb1a386c8305.mp3",
+      "Mamy": "c73dc5c191ca03470e58.mp3",
+      "dzisiaj": "eff1ea643c630a38ab3d.mp3",
+      "spotkanie": "d5f8a8bb7d4d5e23dd9b.mp3",
+      "Kiedy jest termin?": "8dcb05a56c1d837e2e0e.mp3",
+      "Kiedy": "89af64ad0115d210438b.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "termin": "7922f7e9056b00b7a9b3.mp3",
+      "Musimy ustalić priorytety.": "8cc8ce0e61f7cfdee843.mp3",
+      "Musimy": "c3c1ceb0e5a3d0c73e76.mp3",
+      "ustalić": "7bdd5c06488fd74ec876.mp3",
+      "priorytety": "98e8ba5f13c06848c5ab.mp3",
+      "Zespół pracuje nad projektem.": "10de882219e39edd4d44.mp3",
+      "Zespół": "6ff40be2d94670323821.mp3",
+      "pracuje": "47ec8351a363c6db3c07.mp3",
+      "nad": "5235b5cc504c3d739a3f.mp3",
+      "projektem": "1aeb976d218fd96e814d.mp3",
+      "Proszę o aktualne informacje.": "c1ef1e4ece811abe1074.mp3",
+      "Proszę": "95bf10f019f3c186e77c.mp3",
+      "o": "65c74c15a686187bb6bb.mp3",
+      "aktualne": "9cd4d1352fe27d7a0b58.mp3",
+      "informacje": "40d14100be18da068df7.mp3"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": 27,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Bank i płatności",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Chciałbym otworzyć konto.",
+    "Gdzie jest bankomat?",
+    "Chcę zrobić przelew.",
+    "Karta nie działa.",
+    "Czy są dodatkowe opłaty?"
+  ],
+  "transcript": [
+    "Chciałbym otworzyć konto.",
+    "Gdzie jest bankomat?",
+    "Chcę zrobić przelew.",
+    "Karta nie działa.",
+    "Czy są dodatkowe opłaty?"
+  ],
+  "timings": [
+    [
+      0.4,
+      2.028
+    ],
+    [
+      2.678,
+      4.199
+    ],
+    [
+      4.849,
+      6.301
+    ],
+    [
+      6.952,
+      7.985
+    ],
+    [
+      8.635,
+      10.417
+    ]
+  ],
+  "words": [
+    "chciałbym",
+    "otworzyć",
+    "konto",
+    "gdzie",
+    "jest",
+    "bankomat",
+    "chcę",
+    "zrobić",
+    "przelew",
+    "karta",
+    "nie",
+    "działa",
+    "czy",
+    "są",
+    "dodatkowe",
+    "opłaty"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 18,
+    "groups": [
+      [
+        {
+          "key": "chciałbym",
+          "pl": "Chciałbym"
+        },
+        {
+          "key": "otworzyć",
+          "pl": "otworzyć"
+        },
+        {
+          "key": "konto",
+          "pl": "konto"
+        }
+      ],
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "bankomat",
+          "pl": "bankomat"
+        }
+      ],
+      [
+        {
+          "key": "chcę",
+          "pl": "Chcę"
+        },
+        {
+          "key": "zrobić",
+          "pl": "zrobić"
+        },
+        {
+          "key": "przelew",
+          "pl": "przelew"
+        }
+      ],
+      [
+        {
+          "key": "karta",
+          "pl": "Karta"
+        },
+        {
+          "key": "nie",
+          "pl": "nie"
+        },
+        {
+          "key": "działa",
+          "pl": "działa"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "są",
+          "pl": "są"
+        },
+        {
+          "key": "dodatkowe",
+          "pl": "dodatkowe"
+        },
+        {
+          "key": "opłaty",
+          "pl": "opłaty"
+        }
+      ]
+    ],
+    "clips": {
+      "Chciałbym otworzyć konto.": "007e423786f747a6b632.mp3",
+      "Chciałbym": "82276d428e0be67281d6.mp3",
+      "otworzyć": "c995a4a4c923d499498c.mp3",
+      "konto": "519334b707336bfdf4b8.mp3",
+      "Gdzie jest bankomat?": "231b92bcc94aff5e6969.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "bankomat": "ddb1d78073c5c9c1e871.mp3",
+      "Chcę zrobić przelew.": "e2c08f21060367366347.mp3",
+      "Chcę": "2c2e5fb8277a77be3c2c.mp3",
+      "zrobić": "f226410c7662adf94b84.mp3",
+      "przelew": "a9842db0b167c3d62295.mp3",
+      "Karta nie działa.": "c7be1d3bdfd67edb7036.mp3",
+      "Karta": "ffe0438d1af33bf82feb.mp3",
+      "nie": "cd5b158f21b7588b4e9c.mp3",
+      "działa": "71cb862f11120d8c0e4e.mp3",
+      "Czy są dodatkowe opłaty?": "5a5569c328d06f5e548e.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "są": "31ec1412a7510553ea67.mp3",
+      "dodatkowe": "4f7ece44048d718ebc09.mp3",
+      "opłaty": "2eb192e0e9539239421e.mp3"
+    }
+  }
+}

@@ -8,6 +8,6 @@
   "courses": [
     {"code":"de","name":"Deutsch","speech":"de-DE","locale":"de-DE","lessons": ["01-sich-vorstellen", "02-ueber-hobbys-sprechen", "03-wie-man-gluecklich-ist", "04-im-restaurant", "05-goldloeckchen-und-die-drei-baeren", "06-des-kaisers-neue-kleider", "07-jack-und-die-bohnenranke", "08-ali-baba-und-die-vierzig-raeuber", "09-im-hotel"]},
     {"code":"nl","name":"Nederlands","speech":"nl-NL","locale":"nl-NL","lessons": []},
-    {"code":"pl","name":"Polski","speech":"pl-PL","locale":"pl-PL","lessons": []}
+    {"code":"pl","name":"Polski","speech":"pl-PL","locale":"pl-PL","lessons": ["10-pl-daily-01", "11-pl-daily-02", "12-pl-daily-03", "13-pl-daily-04", "14-pl-daily-05", "15-pl-daily-06", "16-pl-daily-07", "17-pl-daily-08", "18-pl-daily-09", "19-pl-daily-10", "20-pl-daily-11", "21-pl-daily-12", "22-pl-daily-13", "23-pl-daily-14", "24-pl-daily-15", "25-pl-daily-16", "26-pl-daily-17", "27-pl-daily-18", "28-pl-daily-19", "29-pl-daily-20", "30-pl-daily-21", "31-pl-daily-22", "32-pl-daily-23", "33-pl-daily-24", "34-pl-daily-25", "35-pl-daily-26", "36-pl-daily-27", "37-pl-daily-28", "38-pl-daily-29", "39-pl-daily-30"]}
   ]
 }

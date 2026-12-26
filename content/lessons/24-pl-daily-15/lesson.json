@@ -1,0 +1,181 @@
+{
+  "id": 24,
+  "course": "pl",
+  "type": "lesson",
+  "title": "W urzędzie",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Mam umówioną wizytę.",
+    "Gdzie mam złożyć wniosek?",
+    "Jakie dokumenty są potrzebne?",
+    "Proszę podpisać tutaj.",
+    "Czy mogę dostać kopię?"
+  ],
+  "transcript": [
+    "Mam umówioną wizytę.",
+    "Gdzie mam złożyć wniosek?",
+    "Jakie dokumenty są potrzebne?",
+    "Proszę podpisać tutaj.",
+    "Czy mogę dostać kopię?"
+  ],
+  "timings": [
+    [
+      0.4,
+      2.109
+    ],
+    [
+      2.759,
+      4.628
+    ],
+    [
+      5.278,
+      7.254
+    ],
+    [
+      7.904,
+      9.566
+    ],
+    [
+      10.216,
+      11.572
+    ]
+  ],
+  "words": [
+    "mam",
+    "umówioną",
+    "wizytę",
+    "gdzie",
+    "złożyć",
+    "wniosek",
+    "jakie",
+    "dokumenty",
+    "są",
+    "potrzebne",
+    "proszę",
+    "podpisać",
+    "tutaj",
+    "czy",
+    "mogę",
+    "dostać",
+    "kopię"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 15,
+    "groups": [
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "umówioną",
+          "pl": "umówioną"
+        },
+        {
+          "key": "wizytę",
+          "pl": "wizytę"
+        }
+      ],
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "mam",
+          "pl": "mam"
+        },
+        {
+          "key": "złożyć",
+          "pl": "złożyć"
+        },
+        {
+          "key": "wniosek",
+          "pl": "wniosek"
+        }
+      ],
+      [
+        {
+          "key": "jakie",
+          "pl": "Jakie"
+        },
+        {
+          "key": "dokumenty",
+          "pl": "dokumenty"
+        },
+        {
+          "key": "są",
+          "pl": "są"
+        },
+        {
+          "key": "potrzebne",
+          "pl": "potrzebne"
+        }
+      ],
+      [
+        {
+          "key": "proszę",
+          "pl": "Proszę"
+        },
+        {
+          "key": "podpisać",
+          "pl": "podpisać"
+        },
+        {
+          "key": "tutaj",
+          "pl": "tutaj"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "dostać",
+          "pl": "dostać"
+        },
+        {
+          "key": "kopię",
+          "pl": "kopię"
+        }
+      ]
+    ],
+    "clips": {
+      "Mam umówioną wizytę.": "b23a449a980419678ddb.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "umówioną": "4ce5677d6a715da5a84f.mp3",
+      "wizytę": "570e94d24b24b5868dbc.mp3",
+      "Gdzie mam złożyć wniosek?": "1e8182ea3536c924226c.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "mam": "24b6b27909d04734a6b6.mp3",
+      "złożyć": "1933c2d3eba7861e76b1.mp3",
+      "wniosek": "bd403d3cea4b7c6bae87.mp3",
+      "Jakie dokumenty są potrzebne?": "5caa5fd655ada4651c9c.mp3",
+      "Jakie": "2a32b06e14658a3b254d.mp3",
+      "dokumenty": "68e382047d8a839941c9.mp3",
+      "są": "31ec1412a7510553ea67.mp3",
+      "potrzebne": "ed94e207f3ff692edf65.mp3",
+      "Proszę podpisać tutaj.": "7f0b6bec34a6e580985d.mp3",
+      "Proszę": "95bf10f019f3c186e77c.mp3",
+      "podpisać": "b97afe336d14feda2f37.mp3",
+      "tutaj": "1a9264123f0659d622d9.mp3",
+      "Czy mogę dostać kopię?": "fcb191c7a58aca4cf121.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "dostać": "9decd2cf459188d99552.mp3",
+      "kopię": "38b0127fff0b3bd1f23a.mp3"
+    }
+  }
+}

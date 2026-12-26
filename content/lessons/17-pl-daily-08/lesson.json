@@ -1,0 +1,193 @@
+{
+  "id": 17,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Transport publiczny",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Jadę do centrum.",
+    "Gdzie kupię bilet?",
+    "Czy ten autobus jedzie na dworzec?",
+    "Na którym przystanku wysiąść?",
+    "Muszę się przesiąść."
+  ],
+  "transcript": [
+    "Jadę do centrum.",
+    "Gdzie kupię bilet?",
+    "Czy ten autobus jedzie na dworzec?",
+    "Na którym przystanku wysiąść?",
+    "Muszę się przesiąść."
+  ],
+  "timings": [
+    [
+      0.4,
+      1.642
+    ],
+    [
+      2.292,
+      3.602
+    ],
+    [
+      4.252,
+      6.453
+    ],
+    [
+      7.103,
+      9.182
+    ],
+    [
+      9.832,
+      11.515
+    ]
+  ],
+  "words": [
+    "jadę",
+    "do",
+    "centrum",
+    "gdzie",
+    "kupię",
+    "bilet",
+    "czy",
+    "ten",
+    "autobus",
+    "jedzie",
+    "na",
+    "dworzec",
+    "którym",
+    "przystanku",
+    "wysiąść",
+    "muszę",
+    "się",
+    "przesiąść",
+    "przesiąść się"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 8,
+    "groups": [
+      [
+        {
+          "key": "jadę",
+          "pl": "Jadę"
+        },
+        {
+          "key": "do",
+          "pl": "do"
+        },
+        {
+          "key": "centrum",
+          "pl": "centrum"
+        }
+      ],
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "kupię",
+          "pl": "kupię"
+        },
+        {
+          "key": "bilet",
+          "pl": "bilet"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "ten",
+          "pl": "ten"
+        },
+        {
+          "key": "autobus",
+          "pl": "autobus"
+        },
+        {
+          "key": "jedzie",
+          "pl": "jedzie"
+        },
+        {
+          "key": "na",
+          "pl": "na"
+        },
+        {
+          "key": "dworzec",
+          "pl": "dworzec"
+        }
+      ],
+      [
+        {
+          "key": "na",
+          "pl": "Na"
+        },
+        {
+          "key": "którym",
+          "pl": "którym"
+        },
+        {
+          "key": "przystanku",
+          "pl": "przystanku"
+        },
+        {
+          "key": "wysiąść",
+          "pl": "wysiąść"
+        }
+      ],
+      [
+        {
+          "key": "muszę",
+          "pl": "Muszę"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "przesiąść",
+          "pl": "przesiąść"
+        },
+        {
+          "key": "przesiąść się",
+          "pl": "przesiąść się"
+        }
+      ]
+    ],
+    "clips": {
+      "Jadę do centrum.": "7f523cb8847246e1075c.mp3",
+      "Jadę": "41387cf4c41b77cd76ca.mp3",
+      "do": "ac0b52a2ae6ef99999bc.mp3",
+      "centrum": "d27c2fbf8703d32c2e25.mp3",
+      "Gdzie kupię bilet?": "8a258b85bcee31b7ca7a.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "kupię": "be2baf4cb52fc0702af8.mp3",
+      "bilet": "aea49165ba40d3f51c5e.mp3",
+      "Czy ten autobus jedzie na dworzec?": "1d1186f202a79c63bc72.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "ten": "e4432baa90819aaef51d.mp3",
+      "autobus": "aff4008b1065f606ffac.mp3",
+      "jedzie": "0b2570dab5266f595ee7.mp3",
+      "na": "3d9fc4bde7ceef058d65.mp3",
+      "dworzec": "1e167295a734adb37e88.mp3",
+      "Na którym przystanku wysiąść?": "418b998630bca8b98338.mp3",
+      "Na": "3d9fc4bde7ceef058d65.mp3",
+      "którym": "cad470cb3b01142e6785.mp3",
+      "przystanku": "52e3f78327d62f69fe02.mp3",
+      "wysiąść": "1b392453eeddd6b34879.mp3",
+      "Muszę się przesiąść.": "1ed78e63d0fc31ee5d04.mp3",
+      "Muszę": "4d29eec42885efe7e285.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "przesiąść": "bd34ac1ef569b80b89ab.mp3",
+      "przesiąść się": "bc58d30aa9c80af6decd.mp3"
+    }
+  }
+}

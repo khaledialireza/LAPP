@@ -1,0 +1,192 @@
+{
+  "id": 31,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Czas wolny i zaproszenia",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Chcesz iść na spacer?",
+    "Chętnie pójdę z tobą.",
+    "Może spotkamy się w sobotę?",
+    "Niestety, mam inne plany.",
+    "Baw się dobrze!"
+  ],
+  "transcript": [
+    "Chcesz iść na spacer?",
+    "Chętnie pójdę z tobą.",
+    "Może spotkamy się w sobotę?",
+    "Niestety, mam inne plany.",
+    "Baw się dobrze!"
+  ],
+  "timings": [
+    [
+      0.4,
+      1.956
+    ],
+    [
+      2.606,
+      4.196
+    ],
+    [
+      4.846,
+      6.766
+    ],
+    [
+      7.416,
+      9.521
+    ],
+    [
+      10.171,
+      11.224
+    ]
+  ],
+  "words": [
+    "chcesz",
+    "iść",
+    "na",
+    "spacer",
+    "chętnie",
+    "pójdę",
+    "z",
+    "tobą",
+    "może",
+    "spotkamy",
+    "się",
+    "w",
+    "sobotę",
+    "niestety",
+    "mam",
+    "inne",
+    "plany",
+    "baw",
+    "dobrze"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 22,
+    "groups": [
+      [
+        {
+          "key": "chcesz",
+          "pl": "Chcesz"
+        },
+        {
+          "key": "iść",
+          "pl": "iść"
+        },
+        {
+          "key": "na",
+          "pl": "na"
+        },
+        {
+          "key": "spacer",
+          "pl": "spacer"
+        }
+      ],
+      [
+        {
+          "key": "chętnie",
+          "pl": "Chętnie"
+        },
+        {
+          "key": "pójdę",
+          "pl": "pójdę"
+        },
+        {
+          "key": "z",
+          "pl": "z"
+        },
+        {
+          "key": "tobą",
+          "pl": "tobą"
+        }
+      ],
+      [
+        {
+          "key": "może",
+          "pl": "Może"
+        },
+        {
+          "key": "spotkamy",
+          "pl": "spotkamy"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "sobotę",
+          "pl": "sobotę"
+        }
+      ],
+      [
+        {
+          "key": "niestety",
+          "pl": "Niestety"
+        },
+        {
+          "key": "mam",
+          "pl": "mam"
+        },
+        {
+          "key": "inne",
+          "pl": "inne"
+        },
+        {
+          "key": "plany",
+          "pl": "plany"
+        }
+      ],
+      [
+        {
+          "key": "baw",
+          "pl": "Baw"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "dobrze",
+          "pl": "dobrze"
+        }
+      ]
+    ],
+    "clips": {
+      "Chcesz iść na spacer?": "20a4a2feabc7b7644b9e.mp3",
+      "Chcesz": "bda4d266a0295cb53889.mp3",
+      "iść": "9b125fe04b802e034cbd.mp3",
+      "na": "3d9fc4bde7ceef058d65.mp3",
+      "spacer": "7eab5c413c968728cb51.mp3",
+      "Chętnie pójdę z tobą.": "3622e0bcb244138de7a2.mp3",
+      "Chętnie": "a219c93a459aaede1e7d.mp3",
+      "pójdę": "bf2ecab9fa5646201a05.mp3",
+      "z": "594e519ae499312b2943.mp3",
+      "tobą": "3a6832dac3d8572ed631.mp3",
+      "Może spotkamy się w sobotę?": "aa5598d23d2e8def5802.mp3",
+      "Może": "f735e5627bd2846a1d78.mp3",
+      "spotkamy": "9d858be6fb01502867f7.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "sobotę": "0a88766b78442b5c6cbf.mp3",
+      "Niestety, mam inne plany.": "03871a8e6987f60ba924.mp3",
+      "Niestety": "d0e8cec3e6b5a3fbc3fc.mp3",
+      "mam": "24b6b27909d04734a6b6.mp3",
+      "inne": "bdfad9bd407580070b08.mp3",
+      "plany": "86ca1756dd1733c7f2a6.mp3",
+      "Baw się dobrze!": "227fa432d377c568f166.mp3",
+      "Baw": "898cb535800fc643c94f.mp3",
+      "dobrze": "bd79ed1281774289d2ac.mp3"
+    }
+  }
+}

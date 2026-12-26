@@ -14,15 +14,15 @@
   };
   // کلماتی که نشان می‌دهند جمله انگلیسی است (توضیح گوینده‌ها)
   const EN = new Set("the is are you what what's where means that it's it to a and or do my i nice meet first next last one word perfect easy like for from how old your favorite imagine we fly sounds but just yourself myself introduce oneself living job free time reflexive verb complicated female age twenty-five five twenty hobbies origin introductions turn".split(" "));
-  const LETTERS = /[A-Za-zÄÖÜäöüß]/;
+  const LETTERS = /\p{L}/u;
 
   const rng = seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   const words = K.words;   // any language's letters (Polish ł, Dutch ĳ …)
   // small words a "find the word" task never asks for
   const filler = w => /^(der|die|das|ein|eine|und|ich|du|wir|ihr|sie|es|mit|aus|in|zu)$/i.test(w);
-  const isGerman = s => words(s).every(w => !EN.has(w.toLowerCase()));
+  const isGerman = s => window.COURSE?.code === "pl" || words(s).every(w => !EN.has(w.toLowerCase()));
   const cleanSentence = s => s.replace(/^[\s"„“(]+|[\s")“]+$/g, "").replace(/\s+/g, " ").trim();
-  const norm = s => s.toLowerCase().replace(/ae/g, "ä").replace(/oe/g, "ö").replace(/ue/g, "ü").replace(/ss/g, "ß").replace(/[^a-zäöüß0-9 ]/g, "").replace(/\s+/g, " ").trim();
+  const norm = s => window.COURSE?.code === "pl" ? s.normalize("NFC").toLocaleLowerCase("pl-PL").replace(/[^\p{L}\p{M}0-9 ]/gu, "").replace(/\s+/g, " ").trim() : s.toLowerCase().replace(/ae/g, "ä").replace(/oe/g, "ö").replace(/ue/g, "ü").replace(/ss/g, "ß").replace(/[^a-zäöüß0-9 ]/g, "").replace(/\s+/g, " ").trim();
 
   function build(L, lines, dictLookup) {
     const R = rng(L.id * 7919 + 17);

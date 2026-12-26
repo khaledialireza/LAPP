@@ -1,0 +1,170 @@
+{
+  "id": 22,
+  "course": "pl",
+  "type": "lesson",
+  "title": "W aptece",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Boli mnie głowa.",
+    "Mam kaszel.",
+    "Czy potrzebuję recepty?",
+    "Jak to stosować?",
+    "Gdzie jest apteka całodobowa?"
+  ],
+  "transcript": [
+    "Boli mnie głowa.",
+    "Mam kaszel.",
+    "Czy potrzebuję recepty?",
+    "Jak to stosować?",
+    "Gdzie jest apteka całodobowa?"
+  ],
+  "timings": [
+    [
+      0.4,
+      1.61
+    ],
+    [
+      2.26,
+      3.233
+    ],
+    [
+      3.883,
+      5.277
+    ],
+    [
+      5.927,
+      7.175
+    ],
+    [
+      7.825,
+      9.914
+    ]
+  ],
+  "words": [
+    "boli",
+    "mnie",
+    "głowa",
+    "boli mnie",
+    "mam",
+    "kaszel",
+    "czy",
+    "potrzebuję",
+    "recepty",
+    "jak",
+    "to",
+    "stosować",
+    "gdzie",
+    "jest",
+    "apteka",
+    "całodobowa"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 13,
+    "groups": [
+      [
+        {
+          "key": "boli",
+          "pl": "Boli"
+        },
+        {
+          "key": "mnie",
+          "pl": "mnie"
+        },
+        {
+          "key": "głowa",
+          "pl": "głowa"
+        },
+        {
+          "key": "boli mnie",
+          "pl": "Boli mnie"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "kaszel",
+          "pl": "kaszel"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "potrzebuję",
+          "pl": "potrzebuję"
+        },
+        {
+          "key": "recepty",
+          "pl": "recepty"
+        }
+      ],
+      [
+        {
+          "key": "jak",
+          "pl": "Jak"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "stosować",
+          "pl": "stosować"
+        }
+      ],
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "apteka",
+          "pl": "apteka"
+        },
+        {
+          "key": "całodobowa",
+          "pl": "całodobowa"
+        }
+      ]
+    ],
+    "clips": {
+      "Boli mnie głowa.": "1a2a69d6799482f85b5c.mp3",
+      "Boli": "103c196cbc599376c163.mp3",
+      "mnie": "737e92c9ff684a0f58c8.mp3",
+      "głowa": "4b40a3d66635f394745f.mp3",
+      "Boli mnie": "bd5a386030c2a86040f4.mp3",
+      "Mam kaszel.": "c6e44db094054c8ab3a5.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "kaszel": "70f7e90219560c605f08.mp3",
+      "Czy potrzebuję recepty?": "1e392943062dd64aa084.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "potrzebuję": "377f2f0655cf4f34d88c.mp3",
+      "recepty": "f2b72181efbb166bd873.mp3",
+      "Jak to stosować?": "377b678269a6e0468060.mp3",
+      "Jak": "03832fddc3ddc8de5e62.mp3",
+      "to": "663ea1bfffe5038f3f0c.mp3",
+      "stosować": "36f3d997e2f739e9dace.mp3",
+      "Gdzie jest apteka całodobowa?": "5fea306e4b52c6f33c30.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "apteka": "fe7464bc17ff005b8b22.mp3",
+      "całodobowa": "49b799b9d1ce3d94d51c.mp3"
+    }
+  }
+}

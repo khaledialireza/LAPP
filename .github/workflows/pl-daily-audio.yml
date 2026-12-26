@@ -1,0 +1,41 @@
+# Builds only this course's own Polish speech using the existing Studio engine.
+name: Polish daily course audio
+on:
+  push:
+    branches: [polish-daily-course]
+    paths:
+      - tools/pl_daily_audio.py
+      - tools/pl_daily_source.txt
+      - .github/workflows/pl-daily-audio.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: polish-daily-audio
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref_name == 'polish-daily-course'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: _studio/.voices
+          key: piper-voices-v1
+      - run: sudo apt-get update && sudo apt-get install -y espeak-ng
+      - run: pip install 'sherpa-onnx==1.13.8' 'av==19.1.0' 'numpy==2.5.5'
+      - run: node tools/test_pl_daily.js
+      - run: python tools/pl_daily_audio.py
+      - name: Save and verify generated audio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/lang/pl/audio content/lessons/*-pl-daily-*
+          git diff --cached --stat
+          git commit -m "Generate Polish daily lesson and vocabulary MP3s" || test -z "$(git status --porcelain)"
+          git push origin HEAD:polish-daily-course

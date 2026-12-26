@@ -1,0 +1,155 @@
+{
+  "id": 14,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Codzienne zakupy",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Gdzie jest mleko?",
+    "Potrzebuję chleba.",
+    "Czy to jest świeże?",
+    "Zapłacę kartą.",
+    "Nie potrzebuję torby."
+  ],
+  "transcript": [
+    "Gdzie jest mleko?",
+    "Potrzebuję chleba.",
+    "Czy to jest świeże?",
+    "Zapłacę kartą.",
+    "Nie potrzebuję torby."
+  ],
+  "timings": [
+    [
+      0.4,
+      1.629
+    ],
+    [
+      2.28,
+      3.414
+    ],
+    [
+      4.064,
+      5.186
+    ],
+    [
+      5.836,
+      7.177
+    ],
+    [
+      7.827,
+      9.303
+    ]
+  ],
+  "words": [
+    "gdzie",
+    "jest",
+    "mleko",
+    "potrzebuję",
+    "chleba",
+    "czy",
+    "to",
+    "świeże",
+    "zapłacę",
+    "kartą",
+    "nie",
+    "torby"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 5,
+    "groups": [
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "mleko",
+          "pl": "mleko"
+        }
+      ],
+      [
+        {
+          "key": "potrzebuję",
+          "pl": "Potrzebuję"
+        },
+        {
+          "key": "chleba",
+          "pl": "chleba"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "świeże",
+          "pl": "świeże"
+        }
+      ],
+      [
+        {
+          "key": "zapłacę",
+          "pl": "Zapłacę"
+        },
+        {
+          "key": "kartą",
+          "pl": "kartą"
+        }
+      ],
+      [
+        {
+          "key": "nie",
+          "pl": "Nie"
+        },
+        {
+          "key": "potrzebuję",
+          "pl": "potrzebuję"
+        },
+        {
+          "key": "torby",
+          "pl": "torby"
+        }
+      ]
+    ],
+    "clips": {
+      "Gdzie jest mleko?": "e5acf3964dbba088e4dc.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "mleko": "09cbe7d090fca3f9eef1.mp3",
+      "Potrzebuję chleba.": "c3999798f80294336235.mp3",
+      "Potrzebuję": "377f2f0655cf4f34d88c.mp3",
+      "chleba": "61677e734b8e2b706982.mp3",
+      "Czy to jest świeże?": "eeae6e4ba079dbc83eb5.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "to": "663ea1bfffe5038f3f0c.mp3",
+      "świeże": "f9e55bfec1b70fd2dcca.mp3",
+      "Zapłacę kartą.": "39cf81fc67429cb7f9ca.mp3",
+      "Zapłacę": "a5bb13e773fde728c987.mp3",
+      "kartą": "87dc1ff56fc72d288943.mp3",
+      "Nie potrzebuję torby.": "4335600c0e6d12d02e21.mp3",
+      "Nie": "cd5b158f21b7588b4e9c.mp3",
+      "potrzebuję": "377f2f0655cf4f34d88c.mp3",
+      "torby": "ec93db7a8011e144b5ec.mp3"
+    }
+  }
+}

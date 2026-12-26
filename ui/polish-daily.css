@@ -1,0 +1,30 @@
+/* Native LAPP lesson shell; only the 30-day Polish lessons use these rules. */
+#lesson.pl-daily-mode .ls-grid{display:flex;flex-direction:column;gap:14px}
+#lesson.pl-daily-mode .ls-path,#lesson.pl-daily-mode .ls-phr,#lesson.pl-daily-mode .ls-gram{display:none!important}
+#plDaily[hidden]{display:none!important}
+.pld-root{color:inherit;direction:rtl;font-size:16px;line-height:1.75;max-width:100%;padding:0 0 16px}
+.pld-head,.pld-sub,.pld-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pld-head{padding:10px 0 15px}.pld-head h2{margin:0;font-size:23px}.pld-head p{margin:5px 0 0;color:var(--muted,currentColor);opacity:.85}
+.pld-percent{font-weight:bold;font-size:22px}
+.pld-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-bottom:15px}
+.pld-tab,.pld-pages button{padding:10px 5px;border:1px solid var(--line,#8883);border-radius:11px;background:var(--tile-2,#8881);color:inherit;font:inherit;cursor:pointer}
+.pld-tab.on,.pld-pages button.cur{background:#b42f4a;color:white;font-weight:bold}
+.pld-sub{margin-bottom:12px}.pld-sub>span{font-size:14px;opacity:.8}.pld-body{min-width:0}
+.pld-card,.pld-context,.pld-tip,.pld-question,.pld-result{border:1px solid var(--line,#8883);background:var(--tile,#8881);border-radius:18px;padding:18px;min-width:0}
+.pld-card{display:flex;flex-direction:column;align-items:stretch;gap:10px}.pld-known{border-color:#41a66f}
+.pld-polish{font:700 clamp(24px,4vw,36px)/1.35 system-ui,sans-serif;direction:ltr;text-align:left;overflow-wrap:anywhere;user-select:text}
+.pld-meaning{font-size:19px;font-weight:bold}.pld-pron{font-size:16px;opacity:.85}.pld-pron span{font-size:13px;font-weight:normal}
+.pld-audio{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pld-audio .btn,.pld-card>.btn,.pld-foot .btn{min-height:44px;font-size:14px}
+.pld-playing,.pld-marked{background:#26764f!important;color:white!important}
+.pld-pages{display:flex;gap:8px;margin:12px 0}.pld-pages button{flex:1}
+.pld-pages button.done,.pld-options button.correct{border-color:#35a75a;color:#238444}
+.pld-foot{margin:14px 0}.pld-foot .btn.big{flex:1}
+.pld-context{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.pld-context b{text-align:left;font-size:20px;user-select:text}
+.pld-words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pld-words .pld-polish{font-size:22px}.pld-words .pld-meaning{font-size:16px}.pld-words .pld-pron{font-size:14px}
+.pld-question{display:flex;flex-direction:column;gap:14px;margin-bottom:12px}.pld-question b{font-size:24px;text-align:left}
+.pld-options{display:grid;gap:8px}.pld-options .btn{min-height:50px;text-align:right;white-space:normal}.pld-options .wrong{border-color:#d94a61;color:#c42f48}.pld-feedback{font-weight:bold}
+.pld-result{text-align:center}.pld-score{font-size:38px;font-weight:bold;color:#299c63}.pld-answer{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:8px;padding:10px 0;text-align:right;border-top:1px solid var(--line,#8883)}.pld-answer b{text-align:left}
+.pld-tip{margin-top:16px;font-size:14px}.pld-tip p{margin:3px 0}.pld-tip small{opacity:.7}.pld-select,.pld-search{font:inherit;color:inherit;background:var(--tile-2,#8882);border:1px solid var(--line,#8883);border-radius:10px;padding:9px;min-height:44px;max-width:100%}.pld-search{width:100%;margin-bottom:12px}
+.pld-root button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:650px){.pld-tabs{gap:4px}.pld-tab{font-size:13px}.pld-words{grid-template-columns:1fr}.pld-card,.pld-question,.pld-context{padding:14px}.pld-audio .btn{padding-inline:10px}.pld-answer{grid-template-columns:1fr auto}.pld-answer b{grid-column:1/-1}.pld-foot .btn{flex:1}.pld-head h2{font-size:20px}}
