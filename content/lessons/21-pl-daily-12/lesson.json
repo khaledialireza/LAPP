@@ -1,0 +1,157 @@
+{
+  "id": 21,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Telefon i internet",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Jaki jest numer telefonu?",
+    "Czy jest tutaj Wi-Fi?",
+    "Jakie jest hasło?",
+    "Internet nie działa.",
+    "Proszę wysłać mi wiadomość."
+  ],
+  "transcript": [
+    "Jaki jest numer telefonu?",
+    "Czy jest tutaj Wi-Fi?",
+    "Jakie jest hasło?",
+    "Internet nie działa.",
+    "Proszę wysłać mi wiadomość."
+  ],
+  "timings": [],
+  "words": [
+    "jaki",
+    "jest",
+    "numer",
+    "telefonu",
+    "czy",
+    "tutaj",
+    "wi-fi",
+    "jakie",
+    "hasło",
+    "internet",
+    "nie",
+    "działa",
+    "proszę",
+    "wysłać",
+    "mi",
+    "wiadomość"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 12,
+    "groups": [
+      [
+        {
+          "key": "jaki",
+          "pl": "Jaki"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "numer",
+          "pl": "numer"
+        },
+        {
+          "key": "telefonu",
+          "pl": "telefonu"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "tutaj",
+          "pl": "tutaj"
+        },
+        {
+          "key": "wi-fi",
+          "pl": "Wi-Fi"
+        }
+      ],
+      [
+        {
+          "key": "jakie",
+          "pl": "Jakie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "hasło",
+          "pl": "hasło"
+        }
+      ],
+      [
+        {
+          "key": "internet",
+          "pl": "Internet"
+        },
+        {
+          "key": "nie",
+          "pl": "nie"
+        },
+        {
+          "key": "działa",
+          "pl": "działa"
+        }
+      ],
+      [
+        {
+          "key": "proszę",
+          "pl": "Proszę"
+        },
+        {
+          "key": "wysłać",
+          "pl": "wysłać"
+        },
+        {
+          "key": "mi",
+          "pl": "mi"
+        },
+        {
+          "key": "wiadomość",
+          "pl": "wiadomość"
+        }
+      ]
+    ],
+    "clips": {
+      "Jaki jest numer telefonu?": "4c7241a31eb0d1b22676.mp3",
+      "Jaki": "d53ffdcb76331cff28a2.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "numer": "bc6955218fef27fc1455.mp3",
+      "telefonu": "cce55539edc541c6075a.mp3",
+      "Czy jest tutaj Wi-Fi?": "97525e342b66e03c0213.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "tutaj": "1a9264123f0659d622d9.mp3",
+      "Wi-Fi": "f1ea8dbd316e2039eb98.mp3",
+      "Jakie jest hasło?": "879e6170a3cbf8700d86.mp3",
+      "Jakie": "2a32b06e14658a3b254d.mp3",
+      "hasło": "599459fdeddadcde2747.mp3",
+      "Internet nie działa.": "d4f5bbd7a4b55abc45cf.mp3",
+      "Internet": "3b0fe0d342e9fa16a5c6.mp3",
+      "nie": "cd5b158f21b7588b4e9c.mp3",
+      "działa": "71cb862f11120d8c0e4e.mp3",
+      "Proszę wysłać mi wiadomość.": "df6f0b02a66e7c0b26db.mp3",
+      "Proszę": "95bf10f019f3c186e77c.mp3",
+      "wysłać": "b33fa45d96914f5cc37a.mp3",
+      "mi": "eee1c1ade6525d246318.mp3",
+      "wiadomość": "c014b11d658428fd9620.mp3"
+    }
+  }
+}

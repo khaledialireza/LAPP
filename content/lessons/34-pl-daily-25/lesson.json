@@ -1,0 +1,163 @@
+{
+  "id": 34,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Rozmowa kwalifikacyjna",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Jakie są moje obowiązki?",
+    "Czy praca jest zdalna?",
+    "Jakie jest wynagrodzenie?",
+    "Mam doświadczenie w pracy zespołowej.",
+    "Dziękuję za rozmowę."
+  ],
+  "transcript": [
+    "Jakie są moje obowiązki?",
+    "Czy praca jest zdalna?",
+    "Jakie jest wynagrodzenie?",
+    "Mam doświadczenie w pracy zespołowej.",
+    "Dziękuję za rozmowę."
+  ],
+  "timings": [],
+  "words": [
+    "jakie",
+    "są",
+    "moje",
+    "obowiązki",
+    "czy",
+    "praca",
+    "jest",
+    "zdalna",
+    "wynagrodzenie",
+    "mam",
+    "doświadczenie",
+    "w",
+    "pracy",
+    "zespołowej",
+    "dziękuję",
+    "za",
+    "rozmowę"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 25,
+    "groups": [
+      [
+        {
+          "key": "jakie",
+          "pl": "Jakie"
+        },
+        {
+          "key": "są",
+          "pl": "są"
+        },
+        {
+          "key": "moje",
+          "pl": "moje"
+        },
+        {
+          "key": "obowiązki",
+          "pl": "obowiązki"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "praca",
+          "pl": "praca"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "zdalna",
+          "pl": "zdalna"
+        }
+      ],
+      [
+        {
+          "key": "jakie",
+          "pl": "Jakie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "wynagrodzenie",
+          "pl": "wynagrodzenie"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "doświadczenie",
+          "pl": "doświadczenie"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "pracy",
+          "pl": "pracy"
+        },
+        {
+          "key": "zespołowej",
+          "pl": "zespołowej"
+        }
+      ],
+      [
+        {
+          "key": "dziękuję",
+          "pl": "Dziękuję"
+        },
+        {
+          "key": "za",
+          "pl": "za"
+        },
+        {
+          "key": "rozmowę",
+          "pl": "rozmowę"
+        }
+      ]
+    ],
+    "clips": {
+      "Jakie są moje obowiązki?": "7ea4b84dde27b46933b9.mp3",
+      "Jakie": "2a32b06e14658a3b254d.mp3",
+      "są": "31ec1412a7510553ea67.mp3",
+      "moje": "14d1c29a5d6073ee234c.mp3",
+      "obowiązki": "75197f33a5f265992327.mp3",
+      "Czy praca jest zdalna?": "e60384578a9b36d304a4.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "praca": "da9f8ef75bf3db27dc09.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "zdalna": "6e203fb2f420075b30a2.mp3",
+      "Jakie jest wynagrodzenie?": "323560e29ced70ac69ad.mp3",
+      "wynagrodzenie": "9440897cedbf666c46be.mp3",
+      "Mam doświadczenie w pracy zespołowej.": "1c172e053599d0e72eda.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "doświadczenie": "61ae997236e33171fac2.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "pracy": "0cc05277d1363e93f8d0.mp3",
+      "zespołowej": "bac1b73ffd62c307ba7f.mp3",
+      "Dziękuję za rozmowę.": "aa6a6c6cbbfde2bdb29c.mp3",
+      "Dziękuję": "c9b9c6a21fb554856940.mp3",
+      "za": "3c42d9ac9807bbf91745.mp3",
+      "rozmowę": "c687229b8635290a9fbd.mp3"
+    }
+  }
+}

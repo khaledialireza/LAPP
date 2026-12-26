@@ -1,0 +1,157 @@
+{
+  "id": 15,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Liczby i ceny",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "To kosztuje pięć złotych.",
+    "Poproszę dwa bilety.",
+    "Mam dziesięć złotych.",
+    "Czy jest coś tańszego?",
+    "Ile kosztuje kilogram jabłek?"
+  ],
+  "transcript": [
+    "To kosztuje pięć złotych.",
+    "Poproszę dwa bilety.",
+    "Mam dziesięć złotych.",
+    "Czy jest coś tańszego?",
+    "Ile kosztuje kilogram jabłek?"
+  ],
+  "timings": [],
+  "words": [
+    "to",
+    "kosztuje",
+    "pięć",
+    "złotych",
+    "poproszę",
+    "dwa",
+    "bilety",
+    "mam",
+    "dziesięć",
+    "czy",
+    "jest",
+    "coś",
+    "tańszego",
+    "ile",
+    "kilogram",
+    "jabłek"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 6,
+    "groups": [
+      [
+        {
+          "key": "to",
+          "pl": "To"
+        },
+        {
+          "key": "kosztuje",
+          "pl": "kosztuje"
+        },
+        {
+          "key": "pięć",
+          "pl": "pięć"
+        },
+        {
+          "key": "złotych",
+          "pl": "złotych"
+        }
+      ],
+      [
+        {
+          "key": "poproszę",
+          "pl": "Poproszę"
+        },
+        {
+          "key": "dwa",
+          "pl": "dwa"
+        },
+        {
+          "key": "bilety",
+          "pl": "bilety"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "dziesięć",
+          "pl": "dziesięć"
+        },
+        {
+          "key": "złotych",
+          "pl": "złotych"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "coś",
+          "pl": "coś"
+        },
+        {
+          "key": "tańszego",
+          "pl": "tańszego"
+        }
+      ],
+      [
+        {
+          "key": "ile",
+          "pl": "Ile"
+        },
+        {
+          "key": "kosztuje",
+          "pl": "kosztuje"
+        },
+        {
+          "key": "kilogram",
+          "pl": "kilogram"
+        },
+        {
+          "key": "jabłek",
+          "pl": "jabłek"
+        }
+      ]
+    ],
+    "clips": {
+      "To kosztuje pięć złotych.": "ecafe91b97aab3040452.mp3",
+      "To": "663ea1bfffe5038f3f0c.mp3",
+      "kosztuje": "e21a7338c8b0da4225dc.mp3",
+      "pięć": "4a860849bab472da12c8.mp3",
+      "złotych": "76bfa24114a086fc8cad.mp3",
+      "Poproszę dwa bilety.": "f6bd337295af2b3930c1.mp3",
+      "Poproszę": "c6587671f874874d4dc9.mp3",
+      "dwa": "8e7c0686e2853efdc540.mp3",
+      "bilety": "60059b7d1b8fa66155d8.mp3",
+      "Mam dziesięć złotych.": "1f956e69301a13dc8c0c.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "dziesięć": "566eb4c9833d2d18646b.mp3",
+      "Czy jest coś tańszego?": "e6afafb5df1555520379.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "coś": "a46dd5c29884a537c6f4.mp3",
+      "tańszego": "7065c31d412d49d2c39b.mp3",
+      "Ile kosztuje kilogram jabłek?": "a154ada05d11e4d7fdae.mp3",
+      "Ile": "898cef1b49045fd8d4bc.mp3",
+      "kilogram": "16db10b2848943982d5d.mp3",
+      "jabłek": "b3b155eb86180a572d95.mp3"
+    }
+  }
+}

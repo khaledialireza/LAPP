@@ -1,0 +1,155 @@
+{
+  "id": 18,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Czas i spotkania",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Która jest godzina?",
+    "O której się spotkamy?",
+    "Mam czas jutro.",
+    "Dzisiaj nie mogę.",
+    "Do zobaczenia wieczorem."
+  ],
+  "transcript": [
+    "Która jest godzina?",
+    "O której się spotkamy?",
+    "Mam czas jutro.",
+    "Dzisiaj nie mogę.",
+    "Do zobaczenia wieczorem."
+  ],
+  "timings": [],
+  "words": [
+    "która",
+    "jest",
+    "godzina",
+    "o",
+    "której",
+    "się",
+    "spotkamy",
+    "mam",
+    "czas",
+    "jutro",
+    "dzisiaj",
+    "nie",
+    "mogę",
+    "do",
+    "zobaczenia",
+    "wieczorem",
+    "do zobaczenia"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 9,
+    "groups": [
+      [
+        {
+          "key": "która",
+          "pl": "Która"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "godzina",
+          "pl": "godzina"
+        }
+      ],
+      [
+        {
+          "key": "o",
+          "pl": "O"
+        },
+        {
+          "key": "której",
+          "pl": "której"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "spotkamy",
+          "pl": "spotkamy"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "czas",
+          "pl": "czas"
+        },
+        {
+          "key": "jutro",
+          "pl": "jutro"
+        }
+      ],
+      [
+        {
+          "key": "dzisiaj",
+          "pl": "Dzisiaj"
+        },
+        {
+          "key": "nie",
+          "pl": "nie"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        }
+      ],
+      [
+        {
+          "key": "do",
+          "pl": "Do"
+        },
+        {
+          "key": "zobaczenia",
+          "pl": "zobaczenia"
+        },
+        {
+          "key": "wieczorem",
+          "pl": "wieczorem"
+        },
+        {
+          "key": "do zobaczenia",
+          "pl": "Do zobaczenia"
+        }
+      ]
+    ],
+    "clips": {
+      "Która jest godzina?": "79c265f33104faf08675.mp3",
+      "Która": "2fe4721289eb7531cdfb.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "godzina": "3eebd18fc60bd7cfed17.mp3",
+      "O której się spotkamy?": "ef463ee67cb6e2087b4f.mp3",
+      "O": "65c74c15a686187bb6bb.mp3",
+      "której": "c25db2a82670114d5dd0.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "spotkamy": "9d858be6fb01502867f7.mp3",
+      "Mam czas jutro.": "94668c9bfff423895a1c.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "czas": "61d0363636742ebdf52f.mp3",
+      "jutro": "5a1574ac89f5c0d31c43.mp3",
+      "Dzisiaj nie mogę.": "08af16314f2c956833ab.mp3",
+      "Dzisiaj": "eff1ea643c630a38ab3d.mp3",
+      "nie": "cd5b158f21b7588b4e9c.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "Do zobaczenia wieczorem.": "f595c3d465a85cd874a4.mp3",
+      "Do": "ac0b52a2ae6ef99999bc.mp3",
+      "zobaczenia": "f25b257cb0df9528d9a1.mp3",
+      "wieczorem": "05b90966265919e7c78b.mp3",
+      "Do zobaczenia": "43f03dd959f85a7d1397.mp3"
+    }
+  }
+}

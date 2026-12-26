@@ -1,0 +1,149 @@
+{
+  "id": 26,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Poczta i paczki",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Chciałbym odebrać paczkę.",
+    "Mam kod odbioru.",
+    "Gdzie jest paczkomat?",
+    "Ile kosztuje wysyłka?",
+    "Czy mogę nadać list?"
+  ],
+  "transcript": [
+    "Chciałbym odebrać paczkę.",
+    "Mam kod odbioru.",
+    "Gdzie jest paczkomat?",
+    "Ile kosztuje wysyłka?",
+    "Czy mogę nadać list?"
+  ],
+  "timings": [],
+  "words": [
+    "chciałbym",
+    "odebrać",
+    "paczkę",
+    "mam",
+    "kod",
+    "odbioru",
+    "gdzie",
+    "jest",
+    "paczkomat",
+    "ile",
+    "kosztuje",
+    "wysyłka",
+    "czy",
+    "mogę",
+    "nadać",
+    "list"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 17,
+    "groups": [
+      [
+        {
+          "key": "chciałbym",
+          "pl": "Chciałbym"
+        },
+        {
+          "key": "odebrać",
+          "pl": "odebrać"
+        },
+        {
+          "key": "paczkę",
+          "pl": "paczkę"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "kod",
+          "pl": "kod"
+        },
+        {
+          "key": "odbioru",
+          "pl": "odbioru"
+        }
+      ],
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "paczkomat",
+          "pl": "paczkomat"
+        }
+      ],
+      [
+        {
+          "key": "ile",
+          "pl": "Ile"
+        },
+        {
+          "key": "kosztuje",
+          "pl": "kosztuje"
+        },
+        {
+          "key": "wysyłka",
+          "pl": "wysyłka"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "nadać",
+          "pl": "nadać"
+        },
+        {
+          "key": "list",
+          "pl": "list"
+        }
+      ]
+    ],
+    "clips": {
+      "Chciałbym odebrać paczkę.": "6cadabad634d6639408e.mp3",
+      "Chciałbym": "82276d428e0be67281d6.mp3",
+      "odebrać": "31c4231a2560c29384ae.mp3",
+      "paczkę": "1fd2cfdd3594f4f2df8c.mp3",
+      "Mam kod odbioru.": "e6043f50b5ea51191e1a.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "kod": "3e09cbb48f28897d30b0.mp3",
+      "odbioru": "b5ff149a858da3a3c831.mp3",
+      "Gdzie jest paczkomat?": "11ec2a6fc3ae8b080352.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "paczkomat": "7322664ada24e1660dd5.mp3",
+      "Ile kosztuje wysyłka?": "c09b58106a6d6c27f3c2.mp3",
+      "Ile": "898cef1b49045fd8d4bc.mp3",
+      "kosztuje": "e21a7338c8b0da4225dc.mp3",
+      "wysyłka": "605caffdd9bf4159492d.mp3",
+      "Czy mogę nadać list?": "91fc72c770f67286b7ae.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "nadać": "b8befbe8634bacd82470.mp3",
+      "list": "a330395cc0a53ad12077.mp3"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": 29,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Pogoda i pory roku",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Dzisiaj jest zimno.",
+    "Pada deszcz.",
+    "Jutro będzie ciepło.",
+    "Czy masz parasol?",
+    "Lubię słoneczną pogodę."
+  ],
+  "transcript": [
+    "Dzisiaj jest zimno.",
+    "Pada deszcz.",
+    "Jutro będzie ciepło.",
+    "Czy masz parasol?",
+    "Lubię słoneczną pogodę."
+  ],
+  "timings": [],
+  "words": [
+    "dzisiaj",
+    "jest",
+    "zimno",
+    "pada",
+    "deszcz",
+    "jutro",
+    "będzie",
+    "ciepło",
+    "czy",
+    "masz",
+    "parasol",
+    "lubię",
+    "słoneczną",
+    "pogodę"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 20,
+    "groups": [
+      [
+        {
+          "key": "dzisiaj",
+          "pl": "Dzisiaj"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "zimno",
+          "pl": "zimno"
+        }
+      ],
+      [
+        {
+          "key": "pada",
+          "pl": "Pada"
+        },
+        {
+          "key": "deszcz",
+          "pl": "deszcz"
+        }
+      ],
+      [
+        {
+          "key": "jutro",
+          "pl": "Jutro"
+        },
+        {
+          "key": "będzie",
+          "pl": "będzie"
+        },
+        {
+          "key": "ciepło",
+          "pl": "ciepło"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "masz",
+          "pl": "masz"
+        },
+        {
+          "key": "parasol",
+          "pl": "parasol"
+        }
+      ],
+      [
+        {
+          "key": "lubię",
+          "pl": "Lubię"
+        },
+        {
+          "key": "słoneczną",
+          "pl": "słoneczną"
+        },
+        {
+          "key": "pogodę",
+          "pl": "pogodę"
+        }
+      ]
+    ],
+    "clips": {
+      "Dzisiaj jest zimno.": "48a89f3fd421d30517cd.mp3",
+      "Dzisiaj": "eff1ea643c630a38ab3d.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "zimno": "7d847279683aa4730039.mp3",
+      "Pada deszcz.": "3fa0e8f896ee1a807eb8.mp3",
+      "Pada": "a2b0bb3c7b56d320a8cf.mp3",
+      "deszcz": "32940771c883f5be8d2d.mp3",
+      "Jutro będzie ciepło.": "b8bada92d5e9a2f0d7cd.mp3",
+      "Jutro": "5a1574ac89f5c0d31c43.mp3",
+      "będzie": "d78685df8407ff9db474.mp3",
+      "ciepło": "2ffc360d38a214db7960.mp3",
+      "Czy masz parasol?": "a1e76bc6c06ebbd9ea68.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "masz": "14718dbb383587609b68.mp3",
+      "parasol": "6e07719f9c2ef99c9769.mp3",
+      "Lubię słoneczną pogodę.": "078fe71f7c4b434e28e8.mp3",
+      "Lubię": "4d067872ff060e3d8715.mp3",
+      "słoneczną": "3c829e820e4861da0fd1.mp3",
+      "pogodę": "e78f07e27d64d3abb395.mp3"
+    }
+  }
+}

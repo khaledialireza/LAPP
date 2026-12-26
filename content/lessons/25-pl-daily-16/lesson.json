@@ -1,0 +1,155 @@
+{
+  "id": 25,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Karta pobytu",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Chciałbym sprawdzić status sprawy.",
+    "Mam kartę pobytu.",
+    "Kiedy będzie decyzja?",
+    "Czy brakuje dokumentów?",
+    "Proszę o potwierdzenie."
+  ],
+  "transcript": [
+    "Chciałbym sprawdzić status sprawy.",
+    "Mam kartę pobytu.",
+    "Kiedy będzie decyzja?",
+    "Czy brakuje dokumentów?",
+    "Proszę o potwierdzenie."
+  ],
+  "timings": [],
+  "words": [
+    "chciałbym",
+    "sprawdzić",
+    "status",
+    "sprawy",
+    "mam",
+    "kartę",
+    "pobytu",
+    "karta pobytu",
+    "kiedy",
+    "będzie",
+    "decyzja",
+    "czy",
+    "brakuje",
+    "dokumentów",
+    "proszę",
+    "o",
+    "potwierdzenie"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 16,
+    "groups": [
+      [
+        {
+          "key": "chciałbym",
+          "pl": "Chciałbym"
+        },
+        {
+          "key": "sprawdzić",
+          "pl": "sprawdzić"
+        },
+        {
+          "key": "status",
+          "pl": "status"
+        },
+        {
+          "key": "sprawy",
+          "pl": "sprawy"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "kartę",
+          "pl": "kartę"
+        },
+        {
+          "key": "pobytu",
+          "pl": "pobytu"
+        },
+        {
+          "key": "karta pobytu",
+          "pl": "karta pobytu"
+        }
+      ],
+      [
+        {
+          "key": "kiedy",
+          "pl": "Kiedy"
+        },
+        {
+          "key": "będzie",
+          "pl": "będzie"
+        },
+        {
+          "key": "decyzja",
+          "pl": "decyzja"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "brakuje",
+          "pl": "brakuje"
+        },
+        {
+          "key": "dokumentów",
+          "pl": "dokumentów"
+        }
+      ],
+      [
+        {
+          "key": "proszę",
+          "pl": "Proszę"
+        },
+        {
+          "key": "o",
+          "pl": "o"
+        },
+        {
+          "key": "potwierdzenie",
+          "pl": "potwierdzenie"
+        }
+      ]
+    ],
+    "clips": {
+      "Chciałbym sprawdzić status sprawy.": "f79fa1ea9bdeab5109ab.mp3",
+      "Chciałbym": "82276d428e0be67281d6.mp3",
+      "sprawdzić": "6e0825b44a46f7bfc803.mp3",
+      "status": "073c1634c496cdb649d1.mp3",
+      "sprawy": "76bdf6d5d80bdcfeff5c.mp3",
+      "Mam kartę pobytu.": "acb031b31cb9064b6074.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "kartę": "66ccd63f586c4b04c7ce.mp3",
+      "pobytu": "b3a8ce1e95abf53d7648.mp3",
+      "karta pobytu": "1893eaee518d155ce358.mp3",
+      "Kiedy będzie decyzja?": "89796293393b7e4adf32.mp3",
+      "Kiedy": "89af64ad0115d210438b.mp3",
+      "będzie": "d78685df8407ff9db474.mp3",
+      "decyzja": "d83df4c9bd75d8546dd1.mp3",
+      "Czy brakuje dokumentów?": "8fc44c8f6dd72ad41df3.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "brakuje": "5bedbafcdb61c0063c38.mp3",
+      "dokumentów": "0448dd91abca58932ed4.mp3",
+      "Proszę o potwierdzenie.": "427dd1e61d3a4b8272a9.mp3",
+      "Proszę": "95bf10f019f3c186e77c.mp3",
+      "o": "65c74c15a686187bb6bb.mp3",
+      "potwierdzenie": "1940d2b7c5e5b9873b72.mp3"
+    }
+  }
+}

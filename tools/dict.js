@@ -71,6 +71,8 @@ function lookupKey(idx, w) {
 function build() {
   const idx = index();
   LESSONS.forEach(L => {
+    // Daily Polish words are generated from the curated per-sentence vocabulary, including expressions.
+    if (L.made === "pl-daily") { console.log(`content/lessons/${L.dir}/lesson.json: ${L.words.length} curated words`); return; }
     const keys = [], missing = new Set();
     L.transcript.forEach(line => {
       line.replace(/^\*\*.+?:\*\*\s*/, "").split(/\s+/).forEach(tok => {

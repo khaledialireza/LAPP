@@ -1,0 +1,173 @@
+{
+  "id": 30,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Przyjaciele i rodzina",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "To jest mój kolega.",
+    "Mam siostrę i brata.",
+    "Czy masz rodzeństwo?",
+    "Lubię spędzać czas z przyjaciółmi.",
+    "Co robisz w weekend?"
+  ],
+  "transcript": [
+    "To jest mój kolega.",
+    "Mam siostrę i brata.",
+    "Czy masz rodzeństwo?",
+    "Lubię spędzać czas z przyjaciółmi.",
+    "Co robisz w weekend?"
+  ],
+  "timings": [],
+  "words": [
+    "to",
+    "jest",
+    "mój",
+    "kolega",
+    "mam",
+    "siostrę",
+    "i",
+    "brata",
+    "czy",
+    "masz",
+    "rodzeństwo",
+    "lubię",
+    "spędzać",
+    "czas",
+    "z",
+    "przyjaciółmi",
+    "co",
+    "robisz",
+    "w",
+    "weekend"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 21,
+    "groups": [
+      [
+        {
+          "key": "to",
+          "pl": "To"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "mój",
+          "pl": "mój"
+        },
+        {
+          "key": "kolega",
+          "pl": "kolega"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "siostrę",
+          "pl": "siostrę"
+        },
+        {
+          "key": "i",
+          "pl": "i"
+        },
+        {
+          "key": "brata",
+          "pl": "brata"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "masz",
+          "pl": "masz"
+        },
+        {
+          "key": "rodzeństwo",
+          "pl": "rodzeństwo"
+        }
+      ],
+      [
+        {
+          "key": "lubię",
+          "pl": "Lubię"
+        },
+        {
+          "key": "spędzać",
+          "pl": "spędzać"
+        },
+        {
+          "key": "czas",
+          "pl": "czas"
+        },
+        {
+          "key": "z",
+          "pl": "z"
+        },
+        {
+          "key": "przyjaciółmi",
+          "pl": "przyjaciółmi"
+        }
+      ],
+      [
+        {
+          "key": "co",
+          "pl": "Co"
+        },
+        {
+          "key": "robisz",
+          "pl": "robisz"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "weekend",
+          "pl": "weekend"
+        }
+      ]
+    ],
+    "clips": {
+      "To jest mój kolega.": "44e8006d1ab4f6f766cd.mp3",
+      "To": "663ea1bfffe5038f3f0c.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "mój": "beabe9e6622cf13af311.mp3",
+      "kolega": "ce7a4d39def22e4234ea.mp3",
+      "Mam siostrę i brata.": "1d3c34bd8089498688ca.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "siostrę": "b38c02ae913257fd5133.mp3",
+      "i": "de7d1b721a1e0632b7cf.mp3",
+      "brata": "9f1e1fe0bbcfccf0fe8f.mp3",
+      "Czy masz rodzeństwo?": "d1e78d8a635b1d89c027.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "masz": "14718dbb383587609b68.mp3",
+      "rodzeństwo": "48cbd2d74a09a1328c40.mp3",
+      "Lubię spędzać czas z przyjaciółmi.": "f5adae9474597eaf9988.mp3",
+      "Lubię": "4d067872ff060e3d8715.mp3",
+      "spędzać": "50d0b45aef1c90b2f9e2.mp3",
+      "czas": "61d0363636742ebdf52f.mp3",
+      "z": "594e519ae499312b2943.mp3",
+      "przyjaciółmi": "701ed88a68bd95dfc345.mp3",
+      "Co robisz w weekend?": "332f46f730f2b357afef.mp3",
+      "Co": "c330ec504d82c24fcd10.mp3",
+      "robisz": "a82b1b88e109a93e9379.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "weekend": "1197a20df1b4c87b10c8.mp3"
+    }
+  }
+}

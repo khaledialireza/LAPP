@@ -52,10 +52,10 @@
   async function loadLang(l) {
     if (!loaded.has(l)) {
       const [, dict, nm, trs] = await Promise.all([
-        I18N.load(l, get), get(`lang/${l}/dict.${COURSE.code}.json`).catch(() => ({})), get(`lang/${l}/names.json`).catch(() => ({})),
-        Promise.all(LESSONS.map(L => get(`lessons/${L.dir}/${l}.json`).catch(() => ({}))))]);
+        I18N.load(l, get), get(`lang/${l}/dict.${COURSE.code}.json`).catch(() => COURSE.code === "pl" ? get("lang/fa/dict.pl.json").catch(() => ({})) : {}), get(`lang/${l}/names.json`).catch(() => ({})),
+        Promise.all(LESSONS.map(L => get(`lessons/${L.dir}/${l}.json`).catch(() => L.made === "pl-daily" && l !== "fa" ? get(`lessons/${L.dir}/fa.json`).catch(() => ({})) : {})))]);
       dicts[l] = dict; names[l] = nm;
-      LESSONS.forEach((L, i) => { L.tr[l] = trs[i]; });
+      LESSONS.forEach((L, i) => { L.tr[l] = trs[i]; if (L.made === "pl-daily" && trs[i].dailyGroups) L.tr.fa = trs[i]; });
       loaded.add(l);
     } else await I18N.load(l, get);
     localize(l);

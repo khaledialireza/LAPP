@@ -1,0 +1,177 @@
+{
+  "id": 37,
+  "course": "pl",
+  "type": "lesson",
+  "title": "W podróży",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Mam rezerwację na dwie noce.",
+    "O której jest wymeldowanie?",
+    "Gdzie mogę zostawić bagaż?",
+    "Poproszę bilet do Krakowa.",
+    "Czy pociąg jest opóźniony?"
+  ],
+  "transcript": [
+    "Mam rezerwację na dwie noce.",
+    "O której jest wymeldowanie?",
+    "Gdzie mogę zostawić bagaż?",
+    "Poproszę bilet do Krakowa.",
+    "Czy pociąg jest opóźniony?"
+  ],
+  "timings": [],
+  "words": [
+    "mam",
+    "rezerwację",
+    "na",
+    "dwie",
+    "noce",
+    "o",
+    "której",
+    "jest",
+    "wymeldowanie",
+    "gdzie",
+    "mogę",
+    "zostawić",
+    "bagaż",
+    "poproszę",
+    "bilet",
+    "do",
+    "krakowa",
+    "czy",
+    "pociąg",
+    "opóźniony"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 28,
+    "groups": [
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "rezerwację",
+          "pl": "rezerwację"
+        },
+        {
+          "key": "na",
+          "pl": "na"
+        },
+        {
+          "key": "dwie",
+          "pl": "dwie"
+        },
+        {
+          "key": "noce",
+          "pl": "noce"
+        }
+      ],
+      [
+        {
+          "key": "o",
+          "pl": "O"
+        },
+        {
+          "key": "której",
+          "pl": "której"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "wymeldowanie",
+          "pl": "wymeldowanie"
+        }
+      ],
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "zostawić",
+          "pl": "zostawić"
+        },
+        {
+          "key": "bagaż",
+          "pl": "bagaż"
+        }
+      ],
+      [
+        {
+          "key": "poproszę",
+          "pl": "Poproszę"
+        },
+        {
+          "key": "bilet",
+          "pl": "bilet"
+        },
+        {
+          "key": "do",
+          "pl": "do"
+        },
+        {
+          "key": "krakowa",
+          "pl": "Krakowa"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "pociąg",
+          "pl": "pociąg"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "opóźniony",
+          "pl": "opóźniony"
+        }
+      ]
+    ],
+    "clips": {
+      "Mam rezerwację na dwie noce.": "6e459047235259fec268.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "rezerwację": "9c56bfe64e998321e708.mp3",
+      "na": "3d9fc4bde7ceef058d65.mp3",
+      "dwie": "53e347749f2a8d874912.mp3",
+      "noce": "eb187b5f30c52229f413.mp3",
+      "O której jest wymeldowanie?": "f6012da9e0f2c18683fd.mp3",
+      "O": "65c74c15a686187bb6bb.mp3",
+      "której": "c25db2a82670114d5dd0.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "wymeldowanie": "afac5db0afabcba7269e.mp3",
+      "Gdzie mogę zostawić bagaż?": "a78005e0299ef368c5a2.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "zostawić": "c64a9b200388f5142f34.mp3",
+      "bagaż": "b7cfa93545afa20b60bd.mp3",
+      "Poproszę bilet do Krakowa.": "96e5edb47c949be1717a.mp3",
+      "Poproszę": "c6587671f874874d4dc9.mp3",
+      "bilet": "aea49165ba40d3f51c5e.mp3",
+      "do": "ac0b52a2ae6ef99999bc.mp3",
+      "Krakowa": "a33bbe6f8b2444df893d.mp3",
+      "Czy pociąg jest opóźniony?": "3214fd003e8d9dd3df3a.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "pociąg": "f01f8f432e53f06f4753.mp3",
+      "opóźniony": "0bbea8bc47c035cab894.mp3"
+    }
+  }
+}

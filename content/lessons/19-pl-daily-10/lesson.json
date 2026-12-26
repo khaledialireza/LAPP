@@ -1,0 +1,177 @@
+{
+  "id": 19,
+  "course": "pl",
+  "type": "lesson",
+  "title": "W restauracji",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Czy mogę zobaczyć menu?",
+    "Dla mnie zupa, proszę.",
+    "Czy to jest ostre?",
+    "Chciałbym wodę bez gazu.",
+    "Było bardzo smaczne."
+  ],
+  "transcript": [
+    "Czy mogę zobaczyć menu?",
+    "Dla mnie zupa, proszę.",
+    "Czy to jest ostre?",
+    "Chciałbym wodę bez gazu.",
+    "Było bardzo smaczne."
+  ],
+  "timings": [],
+  "words": [
+    "czy",
+    "mogę",
+    "zobaczyć",
+    "menu",
+    "dla",
+    "mnie",
+    "zupa",
+    "proszę",
+    "dla mnie",
+    "to",
+    "jest",
+    "ostre",
+    "chciałbym",
+    "wodę",
+    "bez",
+    "gazu",
+    "bez gazu",
+    "było",
+    "bardzo",
+    "smaczne"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 10,
+    "groups": [
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "zobaczyć",
+          "pl": "zobaczyć"
+        },
+        {
+          "key": "menu",
+          "pl": "menu"
+        }
+      ],
+      [
+        {
+          "key": "dla",
+          "pl": "Dla"
+        },
+        {
+          "key": "mnie",
+          "pl": "mnie"
+        },
+        {
+          "key": "zupa",
+          "pl": "zupa"
+        },
+        {
+          "key": "proszę",
+          "pl": "proszę"
+        },
+        {
+          "key": "dla mnie",
+          "pl": "dla mnie"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "ostre",
+          "pl": "ostre"
+        }
+      ],
+      [
+        {
+          "key": "chciałbym",
+          "pl": "Chciałbym"
+        },
+        {
+          "key": "wodę",
+          "pl": "wodę"
+        },
+        {
+          "key": "bez",
+          "pl": "bez"
+        },
+        {
+          "key": "gazu",
+          "pl": "gazu"
+        },
+        {
+          "key": "bez gazu",
+          "pl": "bez gazu"
+        }
+      ],
+      [
+        {
+          "key": "było",
+          "pl": "Było"
+        },
+        {
+          "key": "bardzo",
+          "pl": "bardzo"
+        },
+        {
+          "key": "smaczne",
+          "pl": "smaczne"
+        }
+      ]
+    ],
+    "clips": {
+      "Czy mogę zobaczyć menu?": "f991f18cbd48e6c13890.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "zobaczyć": "f5e7a3d4cdc66b861a24.mp3",
+      "menu": "398991009da1d251792e.mp3",
+      "Dla mnie zupa, proszę.": "d133f17b9cc4216f640e.mp3",
+      "Dla": "cbdd2c8b6ee9a4f32037.mp3",
+      "mnie": "737e92c9ff684a0f58c8.mp3",
+      "zupa": "eec14b9f0c827323ef4a.mp3",
+      "proszę": "95bf10f019f3c186e77c.mp3",
+      "dla mnie": "7f1ff34bf85263fcbaa6.mp3",
+      "Czy to jest ostre?": "c6f58edd7c97b16e8951.mp3",
+      "to": "663ea1bfffe5038f3f0c.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "ostre": "f5a7a269301d1396a65a.mp3",
+      "Chciałbym wodę bez gazu.": "d4dbf6b13fe71f1b0c7b.mp3",
+      "Chciałbym": "82276d428e0be67281d6.mp3",
+      "wodę": "a9a618a4c0662389ac5d.mp3",
+      "bez": "283ada7088c26258bfd6.mp3",
+      "gazu": "4a10011044f89003057e.mp3",
+      "bez gazu": "911ff28e48890c27cfcd.mp3",
+      "Było bardzo smaczne.": "674593a8f237e6571201.mp3",
+      "Było": "8a514a75207cb25b7042.mp3",
+      "bardzo": "0d921ce5f2aca5a88f49.mp3",
+      "smaczne": "cc0a3939f7bebedcfa70.mp3"
+    }
+  }
+}

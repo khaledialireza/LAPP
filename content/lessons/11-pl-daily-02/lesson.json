@@ -1,0 +1,154 @@
+{
+  "id": 11,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Uprzejme prośby",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Przepraszam, czy mogę wejść?",
+    "Proszę mi pomóc.",
+    "Nie rozumiem.",
+    "Czy może pan powtórzyć?",
+    "Bardzo dziękuję za pomoc."
+  ],
+  "transcript": [
+    "Przepraszam, czy mogę wejść?",
+    "Proszę mi pomóc.",
+    "Nie rozumiem.",
+    "Czy może pan powtórzyć?",
+    "Bardzo dziękuję za pomoc."
+  ],
+  "timings": [],
+  "words": [
+    "przepraszam",
+    "czy",
+    "mogę",
+    "wejść",
+    "proszę",
+    "mi",
+    "pomóc",
+    "nie",
+    "rozumiem",
+    "może",
+    "pan",
+    "powtórzyć",
+    "bardzo",
+    "dziękuję",
+    "za",
+    "pomoc"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 2,
+    "groups": [
+      [
+        {
+          "key": "przepraszam",
+          "pl": "Przepraszam"
+        },
+        {
+          "key": "czy",
+          "pl": "czy"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "wejść",
+          "pl": "wejść"
+        }
+      ],
+      [
+        {
+          "key": "proszę",
+          "pl": "Proszę"
+        },
+        {
+          "key": "mi",
+          "pl": "mi"
+        },
+        {
+          "key": "pomóc",
+          "pl": "pomóc"
+        }
+      ],
+      [
+        {
+          "key": "nie",
+          "pl": "Nie"
+        },
+        {
+          "key": "rozumiem",
+          "pl": "rozumiem"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "może",
+          "pl": "może"
+        },
+        {
+          "key": "pan",
+          "pl": "pan"
+        },
+        {
+          "key": "powtórzyć",
+          "pl": "powtórzyć"
+        }
+      ],
+      [
+        {
+          "key": "bardzo",
+          "pl": "Bardzo"
+        },
+        {
+          "key": "dziękuję",
+          "pl": "dziękuję"
+        },
+        {
+          "key": "za",
+          "pl": "za"
+        },
+        {
+          "key": "pomoc",
+          "pl": "pomoc"
+        }
+      ]
+    ],
+    "clips": {
+      "Przepraszam, czy mogę wejść?": "c3fea4da8404dca09c89.mp3",
+      "Przepraszam": "aebdd152e170e85ee52d.mp3",
+      "czy": "d3cbc2563c2cbd95d05e.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "wejść": "989eb0d5a4804fff09d2.mp3",
+      "Proszę mi pomóc.": "f46c0ee96ef7979b37f4.mp3",
+      "Proszę": "95bf10f019f3c186e77c.mp3",
+      "mi": "eee1c1ade6525d246318.mp3",
+      "pomóc": "a7f40aca641f8b0cb9ab.mp3",
+      "Nie rozumiem.": "bbae00b7c7e8a205296d.mp3",
+      "Nie": "cd5b158f21b7588b4e9c.mp3",
+      "rozumiem": "691d3485e23b7e1a0388.mp3",
+      "Czy może pan powtórzyć?": "f3684bfb825fa6426e69.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "może": "f735e5627bd2846a1d78.mp3",
+      "pan": "00e37ffae0562ab6818d.mp3",
+      "powtórzyć": "f7008ab5c7b8ab7b59a7.mp3",
+      "Bardzo dziękuję za pomoc.": "0a347be2bf8c2f7e5482.mp3",
+      "Bardzo": "0d921ce5f2aca5a88f49.mp3",
+      "dziękuję": "c9b9c6a21fb554856940.mp3",
+      "za": "3c42d9ac9807bbf91745.mp3",
+      "pomoc": "b086e4865eef0efb0398.mp3"
+    }
+  }
+}

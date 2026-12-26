@@ -1,0 +1,176 @@
+{
+  "id": 38,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Przeszłość i przyszłość",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Wczoraj byłem w pracy.",
+    "Kupiłem nowy telefon.",
+    "Jutro będę w Warszawie.",
+    "Chcę lepiej mówić po polsku.",
+    "Będę się uczyć codziennie."
+  ],
+  "transcript": [
+    "Wczoraj byłem w pracy.",
+    "Kupiłem nowy telefon.",
+    "Jutro będę w Warszawie.",
+    "Chcę lepiej mówić po polsku.",
+    "Będę się uczyć codziennie."
+  ],
+  "timings": [],
+  "words": [
+    "wczoraj",
+    "byłem",
+    "w",
+    "pracy",
+    "kupiłem",
+    "nowy",
+    "telefon",
+    "jutro",
+    "będę",
+    "warszawie",
+    "chcę",
+    "lepiej",
+    "mówić",
+    "po",
+    "polsku",
+    "po polsku",
+    "się",
+    "uczyć",
+    "codziennie"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 29,
+    "groups": [
+      [
+        {
+          "key": "wczoraj",
+          "pl": "Wczoraj"
+        },
+        {
+          "key": "byłem",
+          "pl": "byłem"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "pracy",
+          "pl": "pracy"
+        }
+      ],
+      [
+        {
+          "key": "kupiłem",
+          "pl": "Kupiłem"
+        },
+        {
+          "key": "nowy",
+          "pl": "nowy"
+        },
+        {
+          "key": "telefon",
+          "pl": "telefon"
+        }
+      ],
+      [
+        {
+          "key": "jutro",
+          "pl": "Jutro"
+        },
+        {
+          "key": "będę",
+          "pl": "będę"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "warszawie",
+          "pl": "Warszawie"
+        }
+      ],
+      [
+        {
+          "key": "chcę",
+          "pl": "Chcę"
+        },
+        {
+          "key": "lepiej",
+          "pl": "lepiej"
+        },
+        {
+          "key": "mówić",
+          "pl": "mówić"
+        },
+        {
+          "key": "po",
+          "pl": "po"
+        },
+        {
+          "key": "polsku",
+          "pl": "polsku"
+        },
+        {
+          "key": "po polsku",
+          "pl": "po polsku"
+        }
+      ],
+      [
+        {
+          "key": "będę",
+          "pl": "Będę"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "uczyć",
+          "pl": "uczyć"
+        },
+        {
+          "key": "codziennie",
+          "pl": "codziennie"
+        }
+      ]
+    ],
+    "clips": {
+      "Wczoraj byłem w pracy.": "d80a32fc4f8bdff6d7b7.mp3",
+      "Wczoraj": "97e53e0e1a0a797f62a1.mp3",
+      "byłem": "d8a52403c5ce47f05144.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "pracy": "0cc05277d1363e93f8d0.mp3",
+      "Kupiłem nowy telefon.": "877e91e9fd62aa763582.mp3",
+      "Kupiłem": "0a3926fc1c21e3630a71.mp3",
+      "nowy": "5606f358625b86940e88.mp3",
+      "telefon": "b7367edaa7bb67576460.mp3",
+      "Jutro będę w Warszawie.": "3ae0d7924dba7269f159.mp3",
+      "Jutro": "5a1574ac89f5c0d31c43.mp3",
+      "będę": "f8ff9a244bd5ab937952.mp3",
+      "Warszawie": "8cea0a8517ef6b639794.mp3",
+      "Chcę lepiej mówić po polsku.": "782cf27c584a11e900ad.mp3",
+      "Chcę": "2c2e5fb8277a77be3c2c.mp3",
+      "lepiej": "e6a180a7f0e9fade7bdc.mp3",
+      "mówić": "f4e91c45fde1539e12e5.mp3",
+      "po": "6199aecf23aba7e87b2d.mp3",
+      "polsku": "2212c3e7fc14aa563cf0.mp3",
+      "po polsku": "bd354826f1a52e0ea2be.mp3",
+      "Będę się uczyć codziennie.": "79b8db12925a32280539.mp3",
+      "Będę": "f8ff9a244bd5ab937952.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "uczyć": "76e6411526b5c1d83336.mp3",
+      "codziennie": "837ba95aaba34f437592.mp3"
+    }
+  }
+}

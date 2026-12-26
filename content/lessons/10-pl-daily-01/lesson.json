@@ -1,0 +1,161 @@
+{
+  "id": 10,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Powitania i pożegnania",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Dzień dobry!",
+    "Cześć, jak się masz?",
+    "Dobrze, dziękuję.",
+    "Mam na imię Alireza.",
+    "Do widzenia!"
+  ],
+  "transcript": [
+    "Dzień dobry!",
+    "Cześć, jak się masz?",
+    "Dobrze, dziękuję.",
+    "Mam na imię Alireza.",
+    "Do widzenia!"
+  ],
+  "timings": [],
+  "words": [
+    "dzień",
+    "dobry",
+    "dzień dobry",
+    "cześć",
+    "jak",
+    "się",
+    "masz",
+    "jak się masz",
+    "dobrze",
+    "dziękuję",
+    "mam",
+    "na",
+    "imię",
+    "mam na imię",
+    "alireza",
+    "do",
+    "widzenia",
+    "do widzenia"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 1,
+    "groups": [
+      [
+        {
+          "key": "dzień",
+          "pl": "Dzień"
+        },
+        {
+          "key": "dobry",
+          "pl": "dobry"
+        },
+        {
+          "key": "dzień dobry",
+          "pl": "Dzień dobry"
+        }
+      ],
+      [
+        {
+          "key": "cześć",
+          "pl": "Cześć"
+        },
+        {
+          "key": "jak",
+          "pl": "jak"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "masz",
+          "pl": "masz"
+        },
+        {
+          "key": "jak się masz",
+          "pl": "jak się masz"
+        }
+      ],
+      [
+        {
+          "key": "dobrze",
+          "pl": "Dobrze"
+        },
+        {
+          "key": "dziękuję",
+          "pl": "dziękuję"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "na",
+          "pl": "na"
+        },
+        {
+          "key": "imię",
+          "pl": "imię"
+        },
+        {
+          "key": "mam na imię",
+          "pl": "mam na imię"
+        },
+        {
+          "key": "alireza",
+          "pl": "Alireza"
+        }
+      ],
+      [
+        {
+          "key": "do",
+          "pl": "Do"
+        },
+        {
+          "key": "widzenia",
+          "pl": "widzenia"
+        },
+        {
+          "key": "do widzenia",
+          "pl": "Do widzenia"
+        }
+      ]
+    ],
+    "clips": {
+      "Dzień dobry!": "6b6170ba2ae9946bad60.mp3",
+      "Dzień": "af7face3b047d75511a5.mp3",
+      "dobry": "a4488dba99c4e36e917f.mp3",
+      "Dzień dobry": "6d7acfc3a70a94269b4a.mp3",
+      "Cześć, jak się masz?": "ef835b5f767e3c46c48c.mp3",
+      "Cześć": "e2f0579652b0c51622f5.mp3",
+      "jak": "03832fddc3ddc8de5e62.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "masz": "14718dbb383587609b68.mp3",
+      "jak się masz": "ca071ca92644f1f2c4ae.mp3",
+      "Dobrze, dziękuję.": "75e4ea2372a857dd796e.mp3",
+      "Dobrze": "bd79ed1281774289d2ac.mp3",
+      "dziękuję": "c9b9c6a21fb554856940.mp3",
+      "Mam na imię Alireza.": "ee6eb3b1571e081c717a.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "na": "3d9fc4bde7ceef058d65.mp3",
+      "imię": "6a7e65f3c2755728fe43.mp3",
+      "mam na imię": "a151042a6f563b8e8de9.mp3",
+      "Alireza": "9989adf46bed80d4c3ed.mp3",
+      "Do widzenia!": "f37e6de4f960c6d6d43e.mp3",
+      "Do": "ac0b52a2ae6ef99999bc.mp3",
+      "widzenia": "c100c49dccc19f60d8ad.mp3",
+      "Do widzenia": "7b6698e1d5601efab4c7.mp3"
+    }
+  }
+}

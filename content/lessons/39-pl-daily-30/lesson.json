@@ -1,0 +1,203 @@
+{
+  "id": 39,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Samodzielna rozmowa",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Czy możemy porozmawiać po polsku?",
+    "Rozumiem trochę, ale uczę się dalej.",
+    "Co to znaczy po polsku?",
+    "Jak mogę powiedzieć to inaczej?",
+    "Dziękuję za cierpliwość i pomoc."
+  ],
+  "transcript": [
+    "Czy możemy porozmawiać po polsku?",
+    "Rozumiem trochę, ale uczę się dalej.",
+    "Co to znaczy po polsku?",
+    "Jak mogę powiedzieć to inaczej?",
+    "Dziękuję za cierpliwość i pomoc."
+  ],
+  "timings": [],
+  "words": [
+    "czy",
+    "możemy",
+    "porozmawiać",
+    "po",
+    "polsku",
+    "rozumiem",
+    "trochę",
+    "ale",
+    "uczę",
+    "się",
+    "dalej",
+    "co",
+    "to",
+    "znaczy",
+    "jak",
+    "mogę",
+    "powiedzieć",
+    "inaczej",
+    "dziękuję",
+    "za",
+    "cierpliwość",
+    "i",
+    "pomoc"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 30,
+    "groups": [
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "możemy",
+          "pl": "możemy"
+        },
+        {
+          "key": "porozmawiać",
+          "pl": "porozmawiać"
+        },
+        {
+          "key": "po",
+          "pl": "po"
+        },
+        {
+          "key": "polsku",
+          "pl": "polsku"
+        }
+      ],
+      [
+        {
+          "key": "rozumiem",
+          "pl": "Rozumiem"
+        },
+        {
+          "key": "trochę",
+          "pl": "trochę"
+        },
+        {
+          "key": "ale",
+          "pl": "ale"
+        },
+        {
+          "key": "uczę",
+          "pl": "uczę"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "dalej",
+          "pl": "dalej"
+        }
+      ],
+      [
+        {
+          "key": "co",
+          "pl": "Co"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "znaczy",
+          "pl": "znaczy"
+        },
+        {
+          "key": "po",
+          "pl": "po"
+        },
+        {
+          "key": "polsku",
+          "pl": "polsku"
+        }
+      ],
+      [
+        {
+          "key": "jak",
+          "pl": "Jak"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "powiedzieć",
+          "pl": "powiedzieć"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "inaczej",
+          "pl": "inaczej"
+        }
+      ],
+      [
+        {
+          "key": "dziękuję",
+          "pl": "Dziękuję"
+        },
+        {
+          "key": "za",
+          "pl": "za"
+        },
+        {
+          "key": "cierpliwość",
+          "pl": "cierpliwość"
+        },
+        {
+          "key": "i",
+          "pl": "i"
+        },
+        {
+          "key": "pomoc",
+          "pl": "pomoc"
+        }
+      ]
+    ],
+    "clips": {
+      "Czy możemy porozmawiać po polsku?": "14d887e41a7f2408e665.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "możemy": "c3c8a0b10fd77f41d06f.mp3",
+      "porozmawiać": "254798ebf09ff7fecf35.mp3",
+      "po": "6199aecf23aba7e87b2d.mp3",
+      "polsku": "2212c3e7fc14aa563cf0.mp3",
+      "Rozumiem trochę, ale uczę się dalej.": "97495cb7c4b1df84936c.mp3",
+      "Rozumiem": "691d3485e23b7e1a0388.mp3",
+      "trochę": "4bc293f1f8c9594d27b4.mp3",
+      "ale": "5c85bb36f3869809fb73.mp3",
+      "uczę": "6fba19180d630a8a9ea0.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "dalej": "aea0198896d1d9953399.mp3",
+      "Co to znaczy po polsku?": "2a45e0ca6d6f4e63ee0c.mp3",
+      "Co": "c330ec504d82c24fcd10.mp3",
+      "to": "663ea1bfffe5038f3f0c.mp3",
+      "znaczy": "bcc28b75af6f1cc29118.mp3",
+      "Jak mogę powiedzieć to inaczej?": "8ee20b618799badcf0aa.mp3",
+      "Jak": "03832fddc3ddc8de5e62.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "powiedzieć": "e5946ef87e6604810e53.mp3",
+      "inaczej": "03ea7b488b784b865f55.mp3",
+      "Dziękuję za cierpliwość i pomoc.": "77d39dc525ee01e453c2.mp3",
+      "Dziękuję": "c9b9c6a21fb554856940.mp3",
+      "za": "3c42d9ac9807bbf91745.mp3",
+      "cierpliwość": "818a9a219cf4be6a9895.mp3",
+      "i": "de7d1b721a1e0632b7cf.mp3",
+      "pomoc": "b086e4865eef0efb0398.mp3"
+    }
+  }
+}

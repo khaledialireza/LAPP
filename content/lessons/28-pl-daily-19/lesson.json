@@ -1,0 +1,152 @@
+{
+  "id": 28,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Kupowanie ubrań",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Czy mogę to przymierzyć?",
+    "Jaki to rozmiar?",
+    "Czy macie większy rozmiar?",
+    "To jest za małe.",
+    "Gdzie jest przymierzalnia?"
+  ],
+  "transcript": [
+    "Czy mogę to przymierzyć?",
+    "Jaki to rozmiar?",
+    "Czy macie większy rozmiar?",
+    "To jest za małe.",
+    "Gdzie jest przymierzalnia?"
+  ],
+  "timings": [],
+  "words": [
+    "czy",
+    "mogę",
+    "to",
+    "przymierzyć",
+    "jaki",
+    "rozmiar",
+    "macie",
+    "większy",
+    "jest",
+    "za",
+    "małe",
+    "gdzie",
+    "przymierzalnia"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 19,
+    "groups": [
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "przymierzyć",
+          "pl": "przymierzyć"
+        }
+      ],
+      [
+        {
+          "key": "jaki",
+          "pl": "Jaki"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "rozmiar",
+          "pl": "rozmiar"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "macie",
+          "pl": "macie"
+        },
+        {
+          "key": "większy",
+          "pl": "większy"
+        },
+        {
+          "key": "rozmiar",
+          "pl": "rozmiar"
+        }
+      ],
+      [
+        {
+          "key": "to",
+          "pl": "To"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "za",
+          "pl": "za"
+        },
+        {
+          "key": "małe",
+          "pl": "małe"
+        }
+      ],
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "przymierzalnia",
+          "pl": "przymierzalnia"
+        }
+      ]
+    ],
+    "clips": {
+      "Czy mogę to przymierzyć?": "d27ddf5315984c5027f3.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "to": "663ea1bfffe5038f3f0c.mp3",
+      "przymierzyć": "3ccf61998240a4692c70.mp3",
+      "Jaki to rozmiar?": "afc73d4938a4e970bb03.mp3",
+      "Jaki": "d53ffdcb76331cff28a2.mp3",
+      "rozmiar": "779d425fd0a7b9085729.mp3",
+      "Czy macie większy rozmiar?": "d1ae2bdad4e7d1dc58f3.mp3",
+      "macie": "f3a45ef4d67a59dfcca4.mp3",
+      "większy": "1e24060ac137bae55a94.mp3",
+      "To jest za małe.": "eb7f61c0558572758c00.mp3",
+      "To": "663ea1bfffe5038f3f0c.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "za": "3c42d9ac9807bbf91745.mp3",
+      "małe": "3440b6eccfaac723c37b.mp3",
+      "Gdzie jest przymierzalnia?": "af29f35367a31e714f1e.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "przymierzalnia": "091800af7c71ceeacb84.mp3"
+    }
+  }
+}

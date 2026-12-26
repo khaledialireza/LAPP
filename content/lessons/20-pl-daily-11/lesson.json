@@ -1,0 +1,167 @@
+{
+  "id": 20,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Mieszkanie",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Gdzie są klucze?",
+    "Czy w mieszkaniu jest pralka?",
+    "Nie działa ogrzewanie.",
+    "Potrzebuję drugiego klucza.",
+    "Kiedy mogę się wprowadzić?"
+  ],
+  "transcript": [
+    "Gdzie są klucze?",
+    "Czy w mieszkaniu jest pralka?",
+    "Nie działa ogrzewanie.",
+    "Potrzebuję drugiego klucza.",
+    "Kiedy mogę się wprowadzić?"
+  ],
+  "timings": [],
+  "words": [
+    "gdzie",
+    "są",
+    "klucze",
+    "czy",
+    "w",
+    "mieszkaniu",
+    "jest",
+    "pralka",
+    "nie",
+    "działa",
+    "ogrzewanie",
+    "potrzebuję",
+    "drugiego",
+    "klucza",
+    "kiedy",
+    "mogę",
+    "się",
+    "wprowadzić",
+    "wprowadzić się"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 11,
+    "groups": [
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "są",
+          "pl": "są"
+        },
+        {
+          "key": "klucze",
+          "pl": "klucze"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "mieszkaniu",
+          "pl": "mieszkaniu"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "pralka",
+          "pl": "pralka"
+        }
+      ],
+      [
+        {
+          "key": "nie",
+          "pl": "Nie"
+        },
+        {
+          "key": "działa",
+          "pl": "działa"
+        },
+        {
+          "key": "ogrzewanie",
+          "pl": "ogrzewanie"
+        }
+      ],
+      [
+        {
+          "key": "potrzebuję",
+          "pl": "Potrzebuję"
+        },
+        {
+          "key": "drugiego",
+          "pl": "drugiego"
+        },
+        {
+          "key": "klucza",
+          "pl": "klucza"
+        }
+      ],
+      [
+        {
+          "key": "kiedy",
+          "pl": "Kiedy"
+        },
+        {
+          "key": "mogę",
+          "pl": "mogę"
+        },
+        {
+          "key": "się",
+          "pl": "się"
+        },
+        {
+          "key": "wprowadzić",
+          "pl": "wprowadzić"
+        },
+        {
+          "key": "wprowadzić się",
+          "pl": "wprowadzić się"
+        }
+      ]
+    ],
+    "clips": {
+      "Gdzie są klucze?": "8e3698c30dcdfc7265a5.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "są": "31ec1412a7510553ea67.mp3",
+      "klucze": "6cac83d50ec749b0a622.mp3",
+      "Czy w mieszkaniu jest pralka?": "9f72476afc8775e28cf4.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "mieszkaniu": "5610fd36f2af30150949.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "pralka": "18e33d10690b53a5f301.mp3",
+      "Nie działa ogrzewanie.": "ff4a7f1e08b2fc185abc.mp3",
+      "Nie": "cd5b158f21b7588b4e9c.mp3",
+      "działa": "71cb862f11120d8c0e4e.mp3",
+      "ogrzewanie": "c3b018477b5b74aaceee.mp3",
+      "Potrzebuję drugiego klucza.": "3153904393990b45ea94.mp3",
+      "Potrzebuję": "377f2f0655cf4f34d88c.mp3",
+      "drugiego": "3af169e663cdf9f327e2.mp3",
+      "klucza": "b44e4cb270a2ba0be00a.mp3",
+      "Kiedy mogę się wprowadzić?": "4dabfa8ca556c3c3d9ad.mp3",
+      "Kiedy": "89af64ad0115d210438b.mp3",
+      "mogę": "e7127c03134fc03beb41.mp3",
+      "się": "c938f26af09c4693cd10.mp3",
+      "wprowadzić": "877ae83c7a679ecc5b98.mp3",
+      "wprowadzić się": "b4ef49605d6c02af713b.mp3"
+    }
+  }
+}

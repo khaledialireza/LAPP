@@ -1,0 +1,149 @@
+{
+  "id": 32,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Codzienne czynności",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Wstaję o siódmej.",
+    "Jem śniadanie w domu.",
+    "Pracuję od rana.",
+    "Wracam wieczorem.",
+    "Muszę zrobić zakupy."
+  ],
+  "transcript": [
+    "Wstaję o siódmej.",
+    "Jem śniadanie w domu.",
+    "Pracuję od rana.",
+    "Wracam wieczorem.",
+    "Muszę zrobić zakupy."
+  ],
+  "timings": [],
+  "words": [
+    "wstaję",
+    "o",
+    "siódmej",
+    "jem",
+    "śniadanie",
+    "w",
+    "domu",
+    "pracuję",
+    "od",
+    "rana",
+    "wracam",
+    "wieczorem",
+    "muszę",
+    "zrobić",
+    "zakupy",
+    "zrobić zakupy"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 23,
+    "groups": [
+      [
+        {
+          "key": "wstaję",
+          "pl": "Wstaję"
+        },
+        {
+          "key": "o",
+          "pl": "o"
+        },
+        {
+          "key": "siódmej",
+          "pl": "siódmej"
+        }
+      ],
+      [
+        {
+          "key": "jem",
+          "pl": "Jem"
+        },
+        {
+          "key": "śniadanie",
+          "pl": "śniadanie"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "domu",
+          "pl": "domu"
+        }
+      ],
+      [
+        {
+          "key": "pracuję",
+          "pl": "Pracuję"
+        },
+        {
+          "key": "od",
+          "pl": "od"
+        },
+        {
+          "key": "rana",
+          "pl": "rana"
+        }
+      ],
+      [
+        {
+          "key": "wracam",
+          "pl": "Wracam"
+        },
+        {
+          "key": "wieczorem",
+          "pl": "wieczorem"
+        }
+      ],
+      [
+        {
+          "key": "muszę",
+          "pl": "Muszę"
+        },
+        {
+          "key": "zrobić",
+          "pl": "zrobić"
+        },
+        {
+          "key": "zakupy",
+          "pl": "zakupy"
+        },
+        {
+          "key": "zrobić zakupy",
+          "pl": "zrobić zakupy"
+        }
+      ]
+    ],
+    "clips": {
+      "Wstaję o siódmej.": "ed744c8c6b74738d99de.mp3",
+      "Wstaję": "881af01d8d2507fedd12.mp3",
+      "o": "65c74c15a686187bb6bb.mp3",
+      "siódmej": "a9418aae2732e320b989.mp3",
+      "Jem śniadanie w domu.": "254fa107842a6d2435c1.mp3",
+      "Jem": "89a9813b2f22485c43be.mp3",
+      "śniadanie": "04ce658e8ec0c5abfb68.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "domu": "2b5d8ba5d6c228578bb5.mp3",
+      "Pracuję od rana.": "43023ba681f6d715e602.mp3",
+      "Pracuję": "4e4ec548fe0453aded12.mp3",
+      "od": "32f30ea0e83c41a331c4.mp3",
+      "rana": "90c5bc16cb06e34ce74e.mp3",
+      "Wracam wieczorem.": "dde7c093c9ee2d8f69da.mp3",
+      "Wracam": "df7c2ae2e1f4abd16753.mp3",
+      "wieczorem": "05b90966265919e7c78b.mp3",
+      "Muszę zrobić zakupy.": "aa5c48fb61ee60d2901c.mp3",
+      "Muszę": "4d29eec42885efe7e285.mp3",
+      "zrobić": "f226410c7662adf94b84.mp3",
+      "zakupy": "f57a00d88a2c28db42c4.mp3",
+      "zrobić zakupy": "297c32dbaa4f7d67d938.mp3"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": 16,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Pytanie o drogę",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Gdzie jest najbliższa apteka?",
+    "Proszę iść prosto.",
+    "Skręć w lewo.",
+    "Czy to daleko?",
+    "Szukam stacji metra."
+  ],
+  "transcript": [
+    "Gdzie jest najbliższa apteka?",
+    "Proszę iść prosto.",
+    "Skręć w lewo.",
+    "Czy to daleko?",
+    "Szukam stacji metra."
+  ],
+  "timings": [],
+  "words": [
+    "gdzie",
+    "jest",
+    "najbliższa",
+    "apteka",
+    "proszę",
+    "iść",
+    "prosto",
+    "skręć",
+    "w",
+    "lewo",
+    "w lewo",
+    "czy",
+    "to",
+    "daleko",
+    "szukam",
+    "stacji",
+    "metra"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 7,
+    "groups": [
+      [
+        {
+          "key": "gdzie",
+          "pl": "Gdzie"
+        },
+        {
+          "key": "jest",
+          "pl": "jest"
+        },
+        {
+          "key": "najbliższa",
+          "pl": "najbliższa"
+        },
+        {
+          "key": "apteka",
+          "pl": "apteka"
+        }
+      ],
+      [
+        {
+          "key": "proszę",
+          "pl": "Proszę"
+        },
+        {
+          "key": "iść",
+          "pl": "iść"
+        },
+        {
+          "key": "prosto",
+          "pl": "prosto"
+        }
+      ],
+      [
+        {
+          "key": "skręć",
+          "pl": "Skręć"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "lewo",
+          "pl": "lewo"
+        },
+        {
+          "key": "w lewo",
+          "pl": "w lewo"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "daleko",
+          "pl": "daleko"
+        }
+      ],
+      [
+        {
+          "key": "szukam",
+          "pl": "Szukam"
+        },
+        {
+          "key": "stacji",
+          "pl": "stacji"
+        },
+        {
+          "key": "metra",
+          "pl": "metra"
+        }
+      ]
+    ],
+    "clips": {
+      "Gdzie jest najbliższa apteka?": "581aea18c605f45cedf0.mp3",
+      "Gdzie": "b23ccd96c30b9a232295.mp3",
+      "jest": "35e99f929e01941f6b1a.mp3",
+      "najbliższa": "5668e8205092319d622f.mp3",
+      "apteka": "fe7464bc17ff005b8b22.mp3",
+      "Proszę iść prosto.": "d47716bb3ffa1c266505.mp3",
+      "Proszę": "95bf10f019f3c186e77c.mp3",
+      "iść": "9b125fe04b802e034cbd.mp3",
+      "prosto": "e2ea356826a3276383fc.mp3",
+      "Skręć w lewo.": "63097a92db0d0eff4eeb.mp3",
+      "Skręć": "07be5c40527890a2c008.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "lewo": "329ee2a7d74ef04b7765.mp3",
+      "w lewo": "b8a42e6cdcd4174b2e60.mp3",
+      "Czy to daleko?": "e3a6f578911974f7bff3.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "to": "663ea1bfffe5038f3f0c.mp3",
+      "daleko": "7defd0f8542afe1969d4.mp3",
+      "Szukam stacji metra.": "46f107b1dc9713ceb695.mp3",
+      "Szukam": "39bc4e8867ebadd6755b.mp3",
+      "stacji": "e0674a2680f002921392.mp3",
+      "metra": "dada9cfc53f62c46a5b2.mp3"
+    }
+  }
+}

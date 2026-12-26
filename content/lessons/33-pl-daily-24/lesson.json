@@ -1,0 +1,173 @@
+{
+  "id": 33,
+  "course": "pl",
+  "type": "lesson",
+  "title": "Szukanie pracy",
+  "level": "A2",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Szukam pracy.",
+    "Jestem inżynierem informatykiem.",
+    "Mam doświadczenie w zarządzaniu projektami.",
+    "Interesuje mnie praca zdalna.",
+    "Mogę zacząć od zaraz."
+  ],
+  "transcript": [
+    "Szukam pracy.",
+    "Jestem inżynierem informatykiem.",
+    "Mam doświadczenie w zarządzaniu projektami.",
+    "Interesuje mnie praca zdalna.",
+    "Mogę zacząć od zaraz."
+  ],
+  "timings": [],
+  "words": [
+    "szukam",
+    "pracy",
+    "jestem",
+    "inżynierem",
+    "informatykiem",
+    "mam",
+    "doświadczenie",
+    "w",
+    "zarządzaniu",
+    "projektami",
+    "interesuje",
+    "mnie",
+    "praca",
+    "zdalna",
+    "praca zdalna",
+    "mogę",
+    "zacząć",
+    "od",
+    "zaraz",
+    "od zaraz"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 24,
+    "groups": [
+      [
+        {
+          "key": "szukam",
+          "pl": "Szukam"
+        },
+        {
+          "key": "pracy",
+          "pl": "pracy"
+        }
+      ],
+      [
+        {
+          "key": "jestem",
+          "pl": "Jestem"
+        },
+        {
+          "key": "inżynierem",
+          "pl": "inżynierem"
+        },
+        {
+          "key": "informatykiem",
+          "pl": "informatykiem"
+        }
+      ],
+      [
+        {
+          "key": "mam",
+          "pl": "Mam"
+        },
+        {
+          "key": "doświadczenie",
+          "pl": "doświadczenie"
+        },
+        {
+          "key": "w",
+          "pl": "w"
+        },
+        {
+          "key": "zarządzaniu",
+          "pl": "zarządzaniu"
+        },
+        {
+          "key": "projektami",
+          "pl": "projektami"
+        }
+      ],
+      [
+        {
+          "key": "interesuje",
+          "pl": "Interesuje"
+        },
+        {
+          "key": "mnie",
+          "pl": "mnie"
+        },
+        {
+          "key": "praca",
+          "pl": "praca"
+        },
+        {
+          "key": "zdalna",
+          "pl": "zdalna"
+        },
+        {
+          "key": "praca zdalna",
+          "pl": "praca zdalna"
+        }
+      ],
+      [
+        {
+          "key": "mogę",
+          "pl": "Mogę"
+        },
+        {
+          "key": "zacząć",
+          "pl": "zacząć"
+        },
+        {
+          "key": "od",
+          "pl": "od"
+        },
+        {
+          "key": "zaraz",
+          "pl": "zaraz"
+        },
+        {
+          "key": "od zaraz",
+          "pl": "od zaraz"
+        }
+      ]
+    ],
+    "clips": {
+      "Szukam pracy.": "6789d09930fb0c38f8f6.mp3",
+      "Szukam": "39bc4e8867ebadd6755b.mp3",
+      "pracy": "0cc05277d1363e93f8d0.mp3",
+      "Jestem inżynierem informatykiem.": "ad6bbcee6652c6a944a4.mp3",
+      "Jestem": "5a07cb5e1d03dc27c348.mp3",
+      "inżynierem": "0404a85ff49e725d47e6.mp3",
+      "informatykiem": "7d50d56c6131a3b36bcc.mp3",
+      "Mam doświadczenie w zarządzaniu projektami.": "cd6bac44f8a45c117d6e.mp3",
+      "Mam": "24b6b27909d04734a6b6.mp3",
+      "doświadczenie": "61ae997236e33171fac2.mp3",
+      "w": "50e721e49c013f00c62c.mp3",
+      "zarządzaniu": "f286b4878995de9f8444.mp3",
+      "projektami": "88e1253e442f88ee5850.mp3",
+      "Interesuje mnie praca zdalna.": "5c39269bc09dea30a262.mp3",
+      "Interesuje": "443945e04fea067def68.mp3",
+      "mnie": "737e92c9ff684a0f58c8.mp3",
+      "praca": "da9f8ef75bf3db27dc09.mp3",
+      "zdalna": "6e203fb2f420075b30a2.mp3",
+      "praca zdalna": "780b084054e16148a581.mp3",
+      "Mogę zacząć od zaraz.": "52f627233cccf3d3e950.mp3",
+      "Mogę": "e7127c03134fc03beb41.mp3",
+      "zacząć": "a379502e492cb3009cdc.mp3",
+      "od": "32f30ea0e83c41a331c4.mp3",
+      "zaraz": "06b48ac28d41c3f45e02.mp3",
+      "od zaraz": "1f65aaead4077dd45065.mp3"
+    }
+  }
+}

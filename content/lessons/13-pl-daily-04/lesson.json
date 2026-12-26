@@ -1,0 +1,129 @@
+{
+  "id": 13,
+  "course": "pl",
+  "type": "lesson",
+  "title": "W kawiarni",
+  "level": "A1",
+  "audio": "audio.mp3",
+  "made": "pl-daily",
+  "phrases": [
+    "Poproszę kawę.",
+    "Czy macie herbatę?",
+    "Bez cukru, proszę.",
+    "Ile to kosztuje?",
+    "Poproszę rachunek."
+  ],
+  "transcript": [
+    "Poproszę kawę.",
+    "Czy macie herbatę?",
+    "Bez cukru, proszę.",
+    "Ile to kosztuje?",
+    "Poproszę rachunek."
+  ],
+  "timings": [],
+  "words": [
+    "poproszę",
+    "kawę",
+    "czy",
+    "macie",
+    "herbatę",
+    "bez",
+    "cukru",
+    "proszę",
+    "ile",
+    "to",
+    "kosztuje",
+    "rachunek"
+  ],
+  "focus": [],
+  "speak": {
+    "topics": [],
+    "cues": []
+  },
+  "daily": {
+    "day": 4,
+    "groups": [
+      [
+        {
+          "key": "poproszę",
+          "pl": "Poproszę"
+        },
+        {
+          "key": "kawę",
+          "pl": "kawę"
+        }
+      ],
+      [
+        {
+          "key": "czy",
+          "pl": "Czy"
+        },
+        {
+          "key": "macie",
+          "pl": "macie"
+        },
+        {
+          "key": "herbatę",
+          "pl": "herbatę"
+        }
+      ],
+      [
+        {
+          "key": "bez",
+          "pl": "Bez"
+        },
+        {
+          "key": "cukru",
+          "pl": "cukru"
+        },
+        {
+          "key": "proszę",
+          "pl": "proszę"
+        }
+      ],
+      [
+        {
+          "key": "ile",
+          "pl": "Ile"
+        },
+        {
+          "key": "to",
+          "pl": "to"
+        },
+        {
+          "key": "kosztuje",
+          "pl": "kosztuje"
+        }
+      ],
+      [
+        {
+          "key": "poproszę",
+          "pl": "Poproszę"
+        },
+        {
+          "key": "rachunek",
+          "pl": "rachunek"
+        }
+      ]
+    ],
+    "clips": {
+      "Poproszę kawę.": "d9aaf5e32dd57fe42389.mp3",
+      "Poproszę": "c6587671f874874d4dc9.mp3",
+      "kawę": "f1036963b1c32794bab5.mp3",
+      "Czy macie herbatę?": "3d69e463a2ac49ed6995.mp3",
+      "Czy": "d3cbc2563c2cbd95d05e.mp3",
+      "macie": "f3a45ef4d67a59dfcca4.mp3",
+      "herbatę": "16aa82b2838e36b60fc1.mp3",
+      "Bez cukru, proszę.": "d23cf6bf17c58a7f8395.mp3",
+      "Bez": "283ada7088c26258bfd6.mp3",
+      "cukru": "f681d2f76269da9ae178.mp3",
+      "proszę": "95bf10f019f3c186e77c.mp3",
+      "Ile to kosztuje?": "4a1b7c6c14efdf0cb049.mp3",
+      "Ile": "898cef1b49045fd8d4bc.mp3",
+      "to": "663ea1bfffe5038f3f0c.mp3",
+      "kosztuje": "e21a7338c8b0da4225dc.mp3",
+      "Poproszę rachunek.": "627c5c18f3ba7b1835f1.mp3",
+      "rachunek": "30d9f9e9db801b9d2b67.mp3"
+    }
+  }
+}

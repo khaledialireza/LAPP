@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=mwcxxeww">
+  <link rel="stylesheet" href="ui/polish-daily.css?v=pldaily30">
 </head>
 <body data-screen="home">
   <div class="frame">
@@ -116,6 +117,7 @@
         <button class="back-btn" data-go="home"><span class="back-chev">‹</span><span data-i18n="tabHome"></span></button>
         <div class="ls-grid">
           <div class="lhero" id="lsHero"></div>
+          <div class="pld-root" id="plDaily" hidden></div>
           <div class="ls-col ls-path"><h3 class="ph-h"><span data-i18n="lsPath"></span><span id="lsPathN"></span></h3><div class="path" id="lsPath"></div></div>
           <div class="ls-col ls-phr"><h3 class="ph-h"><span data-i18n="keyPhrases"></span><span id="lsPhrN"></span></h3><div class="phr" id="phrases"></div></div>
           <div class="ls-col ls-gram"><h3 class="ph-h"><span data-i18n="grammarFocus"></span></h3><div class="gfocus" id="lsGram"></div></div>
@@ -318,10 +320,11 @@
   <script src="ui/kit.js?v=mwcxxeww"></script>
   <script src="i18n.js?v=mwcxxeww"></script>
   <script src="grammar.js?v=mwcxxeww"></script>
-  <script src="exercises.js?v=mwcxxeww"></script>
+  <script src="exercises.js?v=pldaily30"></script>
   <script src="auth.js?v=mwcxxeww"></script>
   <script src="account.js?v=mwcxxeww"></script>
   <script src="course.js?v=mwcxxeww"></script>
-  <script src="content.js?v=mwcxxeww"></script>
+  <script src="ui/polish-daily.js?v=pldaily30"></script>
+  <script src="content.js?v=pldaily30"></script>
 </body>
 </html>
