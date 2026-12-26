@@ -76,7 +76,7 @@
   /* ---------- Navigation ---------- */
   function go(id) {
     if (COURSE.code === "pl" && id !== "lesson") window.PolishDaily?.stop();
-    $(".screen").forEach(s => s.classList.toggle("active", s.id === id));
+    $$(".screen").forEach(s => s.classList.toggle("active", s.id === id));
     // the lesson page opens from the home tile, so home stays lit
     const tab = id === "lesson" || id === "library" ? "home" : id;
     $$(".nav button").forEach(b => b.classList.toggle("on", b.dataset.go === tab));
@@ -1799,8 +1799,12 @@
   $("#popSay").innerHTML = SAY_ICON;
 
   /* ---------- Interface language ---------- */
+  function updateCourseTitle() {
+    if (COURSE.code === "pl") document.title = ({fa: "LAPP | یادگیری لهستانی", en: "LAPP | Learn Polish", ru: "LAPP | Изучение польского", uk: "LAPP | Вивчення польської"})[I18N.lang] || "LAPP | Learn Polish";
+  }
   function applyLang() {
     I18N.apply();
+    updateCourseTitle();
     $$(".js-lang-code").forEach(e => e.textContent = I18N.lang.toUpperCase());
     if (LESSONS.length) setLesson(state.idx);
     if (document.body.dataset.screen === "profile") renderProfile();
@@ -2108,6 +2112,7 @@
 
   setSpeed(state.speed);
   if (LESSONS.length) { const available = L => Account.canOpen(L) && (!window.PolishDaily?.isDaily(L) || PolishDaily.canOpen(L, LESSONS, store)); setLesson(available(LESSONS[state.idx]) ? state.idx : Math.max(0, LESSONS.findIndex(available))); }
+  updateCourseTitle();
   const start = location.hash.slice(1);
   go(start && document.getElementById(start)?.classList.contains("screen") ? start : "home");
 })();
