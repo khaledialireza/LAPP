@@ -58,7 +58,7 @@
   function stop(){
     ++generation;
     if(audio){audio.pause();audio=null;}
-    if(button){button.classList.remove("pl-playing");button.setAttribute("aria-pressed","false");button=null;}
+    if(button){button.classList.remove("pld-playing");button.setAttribute("aria-pressed","false");button=null;}
     audioLabel="";
     if("speechSynthesis" in window)window.speechSynthesis.cancel();
   }
@@ -79,9 +79,9 @@
     const seq=generation;
     audio=new Audio("content/lang/pl/audio/"+file);audioLabel=file;audio.playbackRate=rate;
     button=btn||null;
-    if(button){button.classList.add("pl-playing");button.setAttribute("aria-pressed","true");}
+    if(button){button.classList.add("pld-playing");button.setAttribute("aria-pressed","true");}
     let ended=false;
-    const finish=()=>{if(!ended&&seq===generation){ended=true;audio=null;audioLabel="";if(button){button.classList.remove("pl-playing");button.setAttribute("aria-pressed","false");button=null;}}};
+    const finish=()=>{if(!ended&&seq===generation){ended=true;audio=null;audioLabel="";if(button){button.classList.remove("pld-playing");button.setAttribute("aria-pressed","false");button=null;}}};
     const fail=()=>{if(ended||seq!==generation)return;finish();onError?.();};
     audio.addEventListener("ended",finish,{once:true});audio.addEventListener("error",fail,{once:true});
     audio.play().catch(fail);return true;
