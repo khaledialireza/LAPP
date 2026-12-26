@@ -3,7 +3,7 @@
 All clips are reusable, independently playable MP3 files. Each native lesson
 has a 5-line mix and sample-derived timings. No external API key is required.
 """
-import json, sys, re
+import json, sys, re, subprocess, tempfile, wave
 from pathlib import Path
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
@@ -14,11 +14,34 @@ CLIPS=ROOT/"content/lang/pl/audio"
 CLIPS.mkdir(parents=True,exist_ok=True)
 course=next(c for c in json.loads((ROOT/"content/index.json").read_text("utf-8"))["courses"] if c["code"]=="pl")
 cache={}
+def valid(x):
+    # Polish single-consonant prepositions really can last less than 100 ms.
+    return len(x) >= studio.RATE * .02 and np.isfinite(x).all() and np.max(np.abs(x)) >= .001
+
+def fallback(text):
+    # Polish eSpeak phoneme input avoids saying the alphabet names of "z" and
+    # "w": these standalone prepositions are /z/ and /v/, respectively.
+    spoken = {"z": "[[z]]", "w": "[[v]]"}.get(text.casefold(), text)
+    with tempfile.TemporaryDirectory() as d:
+        wav=Path(d)/"clip.wav"
+        subprocess.run(["espeak-ng","-v","pl","-s","140","-w",str(wav),spoken],check=True)
+        with wave.open(str(wav),"rb") as f:
+            sr=f.getframerate()
+            assert f.getsampwidth()==2 and f.getnchannels()==1
+            x=np.frombuffer(f.readframes(f.getnframes()),dtype="<i2").astype(np.float32)/32768.
+        return studio.trim(studio.resample(x,sr))
+
 def generate(text, name):
     assert re.fullmatch(r"[a-f0-9]{20}\.mp3",name)
     if name not in cache:
-        x=studio.trim(studio.synth(VOICE,text,0.93,lang="pl"))
-        if len(x)<studio.RATE/10 or not np.isfinite(x).all() or np.max(np.abs(x)) < 0.001:
+        if text.casefold() in {"z","w"}:
+            x=fallback(text)
+        else:
+            x=studio.trim(studio.synth(VOICE,text,0.93,lang="pl"))
+            if not valid(x):
+                print(f"Using Polish eSpeak for short utterance {text!r}",flush=True)
+                x=fallback(text)
+        if not valid(x):
             raise RuntimeError(f"No usable speech for {text!r}")
         x=x*min(1.0,0.89/float(np.max(np.abs(x))))
         clip=np.concatenate([np.zeros(int(.12*studio.RATE),np.float32),x,np.zeros(int(.12*studio.RATE),np.float32)])

@@ -27,7 +27,8 @@ jobs:
         with:
           path: _studio/.voices
           key: piper-voices-v1
-      - run: pip install 'sherpa-onnx<2' av numpy
+      - run: sudo apt-get update && sudo apt-get install -y espeak-ng
+      - run: pip install 'sherpa-onnx==1.13.8' 'av==19.1.0' 'numpy==2.5.5'
       - run: node tools/test_pl_daily.js
       - run: python tools/pl_daily_audio.py
       - name: Save and verify generated audio
