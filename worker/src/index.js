@@ -26,6 +26,7 @@ import STORE from "./store.html";
 import LOGIN from "./login.html";
 import CARE from "./customers.html";
 import { storeApi, careApi, logAccount, pubId } from "./care.js";
+import { passkeyApi } from "./passkeys.js";
 import { BRAND } from "./brand.js";
 import { deskApi, worksHere } from "./desk.js";
 import { aiLimit, fail, enc, sha, b64, b64url, STAFF, teamOf } from "./util.js";
@@ -187,6 +188,18 @@ async function deskPage(req, env, url, [html, path]) {
 const H = {
   json, fail, body, need: (req, env, roles) => need(req, env, roles), sendMail, newCode, hashPassword, rand, b64url,
   appUrl, cleanEmail, cleanUser, EMAIL, USERNAME, RESERVED, now, DAY, hasEmail
+};
+// signing in with a passkey ends like the password's: the same checks, the same record
+const PK = {
+  ...H, limit, ip, checkPassword, log: (...a) => logA(...a),
+  async signIn(env, req, u) {
+    if (u.disabled) throw fail("this account is disabled", 403, { code: "disabled" });
+    await promote(env, u);
+    await env.DB.prepare("UPDATE users SET last_seen = ?, country = ? WHERE id = ?").bind(now(), country(req) || u.country, u.id).run();
+    await logA(env, req, u.id, "signin", "with fingerprint or face");
+    const cookie = await startSession(env, req, u);
+    return json(await me(env, req, u), 200, { "Set-Cookie": cookie });
+  }
 };
 const logA = (env, req, uid, kind, d) => logAccount(env, H, req, uid, kind, d).catch(() => {});
 
@@ -371,7 +384,8 @@ async function api(req, env, url, ctx) {
     await env.DB.batch([
       env.DB.prepare("UPDATE codes SET used = 1 WHERE id = ?").bind(c.id),
       env.DB.prepare("UPDATE users SET pw_hash = ?, salt = ?, iter = ?, verified = 1 WHERE id = ?").bind(h.pw_hash, h.salt, h.iter, c.user_id),
-      env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(c.user_id)
+      env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(c.user_id),
+      env.DB.prepare("DELETE FROM passkeys WHERE user_id = ?").bind(c.user_id)   // whoever had the old password may have added one
     ]);
     const u = await env.DB.prepare("SELECT * FROM users WHERE id = ?").bind(c.user_id).first();
     if (u.disabled) throw fail("this account is disabled", 403, { code: "disabled" });
@@ -380,6 +394,9 @@ async function api(req, env, url, ctx) {
     const cookie = await startSession(env, req, u);
     return json(await me(env, req, u), 200, { "Set-Cookie": cookie });
   }
+
+  // fingerprint or face (passkeys): adding, listing, removing, signing in
+  if (p.startsWith("/auth/passkey")) { const r = await passkeyApi(req, env, PK, p); if (r) return r; }
 
   /* ---- signed in ---- */
   if (p === "/me" && M === "GET") {
@@ -634,7 +651,7 @@ async function promote(env, u) {
 /* ================= pages for staff ================= */
 // every page of the panels starts with the same head: the shared kit, the language, icons, theme, pointer,
 // the form controls and the window bridge. One asset version (ASSET_V, set by tools/bump.js) for all of them.
-const ASSET_V = "my8lwjun";
+const ASSET_V = "my8mfoau";
 const HEAD = `<meta charset="utf-8"><meta name="brand" content="${BRAND.name}" data-letter="${BRAND.letter}"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><link rel="icon" href="/ui/kx5.svg?v=${ASSET_V}" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ui/kit.css?v=${ASSET_V}">
@@ -847,7 +864,7 @@ async function adminApi(req, env, p, url) {
     if ((await env.DB.prepare("SELECT managed_by FROM users WHERE id = ?").bind(id).first() || {}).managed_by) throw fail("this account belongs to a school — its school admin manages it", 403);
     const s = await env.DB.prepare("SELECT status FROM subscriptions WHERE user_id = ?").bind(id).first();
     if (s && ["active", "trialing", "past_due"].includes(s.status)) throw fail("this user has a running subscription — cancel it in Stripe first", 409);
-    await env.DB.batch(["sessions", "codes", "progress", "subscriptions"].map(t => env.DB.prepare(`DELETE FROM ${t} WHERE user_id = ?`).bind(id))
+    await env.DB.batch(["sessions", "codes", "progress", "subscriptions", "passkeys"].map(t => env.DB.prepare(`DELETE FROM ${t} WHERE user_id = ?`).bind(id))
       .concat(env.DB.prepare("DELETE FROM users WHERE id = ?").bind(id)));
     return json({ ok: true });
   }

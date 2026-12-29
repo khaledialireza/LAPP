@@ -1,4 +1,12 @@
 {
+ "Fingerprint or face": "Отпечаток пальца или лицо",
+ "sign in without your password": "вход без пароля",
+ "Add this device": "Добавить это устройство",
+ "Your password": "Ваш пароль",
+ "Not added. Try again.": "Не добавлено. Попробуйте ещё раз.",
+ "This device is already added.": "Это устройство уже добавлено.",
+ "This device was added": "Устройство добавлено",
+ "Sign in with fingerprint or face": "Войти по отпечатку или лицу",
  "_note": "Staff and school pages: English text → this language. Keys with {a} match any value. List new strings with: node tools/panel-strings.js --missing",
  "A bedtime story for B1": "Сказка на ночь для B1",
  "a gap next to lessons you already have · click a cell to make a lesson there": "пробел рядом с уроками, которые уже есть · нажмите на ячейку, чтобы создать урок",

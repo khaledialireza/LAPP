@@ -118,7 +118,7 @@
   const initial = n => (n || "?").trim().charAt(0).toUpperCase();
   const errText = e => ({
     email: t("acErrEmail"), password: t("acErrPassword"), wrong: t("acErrWrong"), nouser: t("acErrNoUser"), username: t("acErrUsername"), taken: t("acErrTaken"), exists: t("acErrExists"),
-    rate: t("acErrRate"), code: t("acErrCode"), expired: t("acErrExpired"), disabled: t("acErrDisabled"), current: t("acErrCurrent"), billing: t("acErrBilling"), mail: t("acErrMail")
+    rate: t("acErrRate"), code: t("acErrCode"), expired: t("acErrExpired"), disabled: t("acErrDisabled"), current: t("acErrCurrent"), billing: t("acErrBilling"), mail: t("acErrMail"), passkey: t("acErrPasskey")
   })[e.code] || (e.status ? e.message : t("acErrNet"));
   const localWords = () => (jget("lapp:known", []) || []).length;
   const localDays = () => Object.keys(jget("lapp:daily", {}) || {}).length;
@@ -163,6 +163,7 @@
         <form class="ac-form" data-form="email" novalidate><label class="ac-l ac-dt" for="acEmail">${esc(t("acEmailOrUser"))}</label>
         <input class="ac-in" id="acEmail" type="text" dir="ltr" inputmode="email" autocomplete="username" autocapitalize="off" spellcheck="false" required value="${esc(W.email)}" placeholder="${esc(t("acEmailOrUser"))}" aria-label="${esc(t("acEmailOrUser"))}">${err}
         <button class="wc-go" type="submit">${esc(t("acContinue"))}</button></form>`;
+      if (api && K.passkey.ok()) h += `<button type="button" class="wc-go ac-ghost" data-ac="passkey">${esc(t("acPkIn"))}</button>`;
       if (!W.closable) {
         if (api) h += `<div class="ac-or ac-dt">${esc(t("acOr"))}</div><button type="button" class="wc-go ac-ghost" id="wcGuest">${esc(t("wcNoLogin"))}</button>`;
         else h += `<input class="wc-name" id="wcName" maxlength="30" autocomplete="given-name" placeholder="${esc(t("wcName"))}" aria-label="${esc(t("wcName"))}" value="${esc(jget("lapp:name", ""))}"><button type="button" class="wc-go" id="wcGuest">${esc(t("wcGuest"))}</button>`;
@@ -330,6 +331,11 @@
     else if (k === "close") close();
     else if (k === "forgot") go("forgot");
     else if (k === "newmail") go("newmail");
+    else if (k === "passkey") {
+      if (W.busy) return; W.busy = true; a.disabled = true;
+      try { await afterSignIn(await K.passkey.login(), false); } catch (x) { if (!K.passkey.cancelled(x)) showErr(x); }
+      finally { W.busy = false; a.disabled = false; }
+    }
     else if (k === "tocode") go("verify");
     else if (k === "later") finish(true);
     else if (k === "resend") {
@@ -396,6 +402,26 @@
       catch (x) { const e2 = el.querySelector("#pwErr"); e2.textContent = errText(x); e2.hidden = false; }
     };
   }
+  // fingerprint or face: the devices that may sign in, and adding this one (with the password)
+  function passkeySheet() {
+    const el = sheet(`<h3 class="ac-h">${esc(t("acPk"))}</h3><p class="ac-mu">${esc(t("acPkSub"))}</p><div id="pkList"></div>
+      <form class="ac-form" id="pkForm"><input type="email" autocomplete="username" value="${esc((Auth.session || {}).email || "")}" hidden>
+      <label class="ac-l" for="pkPw">${esc(t("acPassword"))}</label>${pwField("pkPw", "current-password")}
+      <div class="ac-err" id="pkErr" role="alert" hidden></div><button class="wc-go" type="submit">${esc(t("acPkAdd"))}</button></form>`);
+    const say = m => { const e2 = el.querySelector("#pkErr"); e2.textContent = m; e2.hidden = !m; };
+    const list = async () => {
+      const l = await K.passkey.list().catch(() => []);
+      el.querySelector("#pkList").innerHTML = l.map(k => `<div class="pf-row"><span>🔑 <bdi>${esc(k.name || "Passkey")}</bdi> · ${esc(new Date(k.created_at).toLocaleDateString(I18N.info().locale))}</span><button type="button" class="pf-out" data-pkdel="${esc(k.id)}">${esc(t("acPkDel"))}</button></div>`).join("");
+    };
+    el.querySelector("#pkList").onclick = async ev => { const b = ev.target.closest("[data-pkdel]"); if (!b) return; try { await K.passkey.remove(b.dataset.pkdel); await list(); } catch (x) { say(errText(x)); } };
+    el.querySelector("#pkForm").onsubmit = async ev => {
+      ev.preventDefault(); say(""); const b = ev.target.querySelector("[type=submit]"); if (b.disabled) return; b.disabled = true;
+      try { await K.passkey.add(el.querySelector("#pkPw").value); el.querySelector("#pkPw").value = ""; toast(t("acPkDone")); await list(); }
+      catch (x) { say(K.passkey.cancelled(x) ? t("acPkNo") : x.name === "InvalidStateError" ? t("acPkHave") : errText(x)); }
+      finally { b.disabled = false; }
+    };
+    list();
+  }
   async function portal() {
     try { const r = await call("POST", "/billing/portal"); location.href = r.url; } catch (x) { toast(errText(x)); }
   }
@@ -441,6 +467,7 @@
       + orgs.map(o => `<a class="pf-row pf-link" href="/s/${esc(o.slug)}"><span>🏫 ${esc(o.name)} <span class="ac-badge free">${esc(o.role)}</span></span><span class="v">›</span></a>`).join("")
       + (["manager", "admin", "designer"].includes(s.role) || orgs.some(o => o.role !== "student") ? `<a class="pf-row pf-link" href="/manage"><span>🛠 ${esc(t("acAdmin"))}</span><span class="v">›</span></a>` : "")
       + (isStaff() ? `<a class="pf-row pf-link" href="/studio"><span>🎬 ${esc(t("acStudio"))}</span><span class="v">›</span></a>` : "")
+      + (K.passkey.ok() ? row("👆", t("acPk"), "passkey") : "")
       + row("🔒", t("acChangePw"), "password")
       + `<button type="button" class="pf-row pf-link danger" data-acct="out"><span>${esc(t("signOut"))}</span></button>`;
     return { save, rows };
@@ -454,6 +481,7 @@
     else if (k === "portal") portal();
     else if (k === "copyid") K.copy((Auth.session || {}).pub || "");
     else if (k === "password") passwordSheet();
+    else if (k === "passkey") passkeySheet();
     else if (k === "out") signOut();
   });
 

@@ -32,7 +32,7 @@ function draw() {
     : S.step === "pw"
     ? `<button type="button" class="who" data-change><span>${E(S.id)}</span><small>Change</small></button><div style="height:10px"></div><input class="in" id="pw" type="password" name="password" autocomplete="current-password" placeholder="Password" autofocus><div style="height:10px"></div><button class="b pr go" ${S.busy ? "disabled" : ""}>${S.busy ? "Signing in…" : "Sign in"}</button>`
     : `<p style="text-align:center;color:var(--mu)">If ${E(S.id)} has an account, a link to choose a new password is on its way.</p>`;
-  $("#foot").innerHTML = S.step === "pw" ? `<button type="button" class="lnk" data-forgot>Forgot password?</button>` : S.step === "sent" ? `<button type="button" class="lnk" data-change>Back</button>` : "";
+  $("#foot").innerHTML = S.step === "id" && K.passkey.ok() ? `<button type="button" class="lnk" data-passkey>Sign in with fingerprint or face</button>` : S.step === "pw" ? `<button type="button" class="lnk" data-forgot>Forgot password?</button>` : S.step === "sent" ? `<button type="button" class="lnk" data-change>Back</button>` : "";
   setTimeout(() => $("#id, #pw")?.focus(), 30);
 }
 $("#f").onsubmit = async e => {
@@ -46,6 +46,11 @@ $("#f").onsubmit = async e => {
 };
 document.addEventListener("click", async e => {
   if (e.target.closest("[data-change]")) { S.step = "id"; $("#err").textContent = ""; return draw(); }
+  if (e.target.closest("[data-passkey]")) {
+    $("#err").textContent = "";
+    try { await K.passkey.login(); location.replace(NEXT); } catch (x) { if (!K.passkey.cancelled(x)) $("#err").textContent = x.message || "Could not sign in"; }
+    return;
+  }
   if (e.target.closest("[data-forgot]")) {
     if (!/@/.test(S.id)) { $("#err").textContent = "Enter your e-mail to get a link"; S.step = "id"; return draw(); }
     try { await call("POST", "/auth/forgot", { email: S.id }); } catch {}

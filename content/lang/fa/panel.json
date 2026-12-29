@@ -1,4 +1,12 @@
 {
+ "Fingerprint or face": "اثر انگشت یا چهره",
+ "sign in without your password": "ورود بدون رمز",
+ "Add this device": "افزودن این دستگاه",
+ "Your password": "رمز شما",
+ "Not added. Try again.": "اضافه نشد. دوباره امتحان کنید.",
+ "This device is already added.": "این دستگاه از قبل اضافه شده است.",
+ "This device was added": "این دستگاه اضافه شد",
+ "Sign in with fingerprint or face": "ورود با اثر انگشت یا چهره",
  "_note": "Staff and school pages: English text → this language. Keys with {a} match any value. List new strings with: node tools/panel-strings.js --missing",
  "A bedtime story for B1": "یک داستان شب برای B1",
  "a gap next to lessons you already have · click a cell to make a lesson there": "جای خالی کنار درس‌هایی که داری · روی خانه بزن تا آن‌جا درس بسازی",

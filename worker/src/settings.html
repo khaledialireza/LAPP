@@ -34,6 +34,7 @@ function draw() {
     ${ME.pub ? `<div class="opt"><div><b>Your ID</b></div><span style="display:flex;gap:8px;align-items:center"><code style="font:600 15px ui-monospace,Menlo,monospace;letter-spacing:.08em">${E(ME.pub)}</code><button class="b" id="copyId">${I("copy", 15)} Copy</button></span></div>` : ""}
     <div class="opt"><div><b>Photo</b><small>shown on the taskbar, the lock screen and to your team</small></div><div style="display:flex;gap:8px"><button class="b" id="photo">${I("image", 14)} ${ME.avatar ? "Change" : "Add a photo"}</button>${ME.avatar ? `<button class="b" id="nophoto">Remove</button>` : ""}<input type="file" id="photoIn" accept="image/*" hidden></div></div>
     <div class="opt"><div><b>Lock the screen</b><small>${E(keyName("Ctrl+Alt+L"))} · your windows stay as they are</small></div><button class="b" data-tell="lock">${I("lock", 14)} Lock now</button></div>
+    ${K.passkey.ok() ? `<div class="opt"><div><b>Fingerprint or face</b><small>sign in without your password</small></div><button class="b" id="pkAdd">${I("plus", 14)} Add this device</button></div><div id="pkList"></div>` : ""}
     <div class="opt"><div><b>Language</b><small>the whole system follows it</small></div><button class="b" id="lang">${I("globe", 14)} ${(window.PanelI18N ? PanelI18N.lang : "en").toUpperCase()}</button></div></div>
     <h3 style="margin:18px 0 8px;font-size:14px">Log</h3><div class="card rows" id="myLog"><div class="opt"><small>…</small></div></div>`;
   if (part === "look") h = `<h2>Look & theme</h2><div class="sub">Changes the desktop and every window at once.</div>
@@ -64,13 +65,26 @@ function draw() {
   if (part === "about") h = `<h2>About</h2><div class="card rows"><div class="opt"><div><b>${E(K.BRAND)}</b><small>Icons: Lucide (ISC licence)</small></div></div></div>`;
   $("#main").innerHTML = `<div class="top" data-chrome><h1>Settings</h1></div>` + h;
   if (part === "ai" && window.AISettings) AISettings.mount($("#aiBox"));
+  if (part === "you") drawKeys();
   if (part === "you") K.api("GET", "/me/log").then(r => { const KIND = { signin: "Signed in", signout: "Signed out", wrongpw: "Wrong password", unlock: "Screen unlocked", password: "Password", account: "Account changed", linked: "Linked account", unlinked: "Linked account removed", role: "Role changed", org: "Organisation", support: "Support", store: "Apps", suspended: "Suspended", lifted: "Suspension lifted" };
     const box = $("#myLog"); if (!box) return;
     box.innerHTML = r.log.map(l => `<div class="opt"><div><b>${E(KIND[l.kind] || l.kind)}</b><small>${E([l.detail, l.device, l.country].filter(Boolean).join(" · "))}</small></div><small>${E(new Date(l.at).toLocaleString(K.loc(), { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }))}</small></div>`).join("") || `<div class="opt"><small>—</small></div>`; }).catch(() => {});
   LAPPFrame.sync();
 }
 if (window.LAPPFrame) LAPPFrame.menus = () => [{ label: "Go", items: PARTS.map(([k, ic, l]) => ({ label: k === "you" && ME ? ME.name || "@" + ME.username : l, icon: ic, on: part === k, run: () => { part = k; draw(); } })) }];
+async function drawKeys() {
+  const l = await K.passkey.list().catch(() => []), box = $("#pkList"); if (!box) return;
+  box.innerHTML = l.map(k => `<div class="opt"><div><b translate="no">${E(k.name || "Passkey")}</b><small>${E(new Date(k.created_at).toLocaleDateString(K.loc()))}</small></div><button class="b" data-pkdel="${E(k.id)}">Remove</button></div>`).join("");
+}
+function addKey() {
+  return K.form("Fingerprint or face", [{ name: "password", label: "Your password", type: "password", required: true, attrs: 'autocomplete="current-password"' }], async v => {
+    try { await K.passkey.add(v.password); } catch (x) { throw K.passkey.cancelled(x) ? new Error("Not added. Try again.") : x.name === "InvalidStateError" ? new Error("This device is already added.") : x; }
+    K.toast("This device was added"); drawKeys();
+  }, "Continue", { ready: f => { f.elements.password.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); f.querySelector("button[value=ok]").click(); } }; } });   // Enter continues (the dialog's first button is Cancel)
+}
 document.addEventListener("click", e => {
+  if (e.target.closest("#pkAdd")) return addKey();
+  const pd = e.target.closest("[data-pkdel]"); if (pd) return K.passkey.remove(pd.dataset.pkdel).then(drawKeys).catch(x => K.toast(x.message, { kind: "err" }));
   if (e.target.closest("#copyId")) return K.copy(ME.pub);
   const t = e.target;
   const cs = t.closest("[data-ccseg]"); if (cs) { const [k, v] = cs.dataset.ccseg.split(":"); LS.set("lapp.cc", { ...(LS.get("lapp.cc", {}) || {}), [k]: v }); tell("cc", { [k]: v }); return draw(); }

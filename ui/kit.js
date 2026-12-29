@@ -111,6 +111,28 @@
   };
   K.api = K.apiAt("/api");
 
+  /* ---------- fingerprint or face sign-in (worker/src/passkeys.js) ---------- */
+  const b64u = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const bin = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+  const pkCall = K.apiAt("/api", { signin: false });
+  K.passkey = {
+    ok: () => !!(window.PublicKeyCredential && navigator.credentials && window.isSecureContext),
+    // closing the browser's own question is no error
+    cancelled: e => !!e && (e.name === "NotAllowedError" || e.name === "AbortError"),
+    device: () => (/iPhone|iPad|Android|Windows|Macintosh|CrOS|Linux/.exec(navigator.userAgent) || [""])[0].replace("Macintosh", "Mac").replace("CrOS", "Chromebook"),
+    list: async () => (await pkCall("GET", "/auth/passkeys")).passkeys,
+    remove: id => pkCall("DELETE", "/auth/passkeys/" + encodeURIComponent(id)),
+    async add(password) {
+      const o = await pkCall("POST", "/auth/passkeys/new", { password });
+      const c = await navigator.credentials.create({ publicKey: { ...o, challenge: bin(o.challenge), user: { ...o.user, id: bin(o.user.id) }, excludeCredentials: o.excludeCredentials.map(x => ({ ...x, id: bin(x.id) })) } });
+      return pkCall("POST", "/auth/passkeys", { name: K.passkey.device(), clientDataJSON: b64u(c.response.clientDataJSON), attestationObject: b64u(c.response.attestationObject) });
+    },
+    async login() {
+      const o = await pkCall("POST", "/auth/passkey/ask"), c = await navigator.credentials.get({ publicKey: { ...o, challenge: bin(o.challenge) } });
+      return pkCall("POST", "/auth/passkey/login", { id: c.id, clientDataJSON: b64u(c.response.clientDataJSON), authenticatorData: b64u(c.response.authenticatorData), signature: b64u(c.response.signature) });
+    }
+  };
+
   /* ---------- a lesson: its state, opening it, making a new one — the same everywhere ---------- */
   // the studio, in a window of the desktop (or a new tab when there is none)
   K.studioUrl = (id, part = "script", org = "") => `/studio${org ? "?org=" + encodeURIComponent(org) : ""}#${part}/${id}`;
