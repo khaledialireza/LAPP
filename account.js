@@ -163,7 +163,7 @@
         <form class="ac-form" data-form="email" novalidate><label class="ac-l ac-dt" for="acEmail">${esc(t("acEmailOrUser"))}</label>
         <input class="ac-in" id="acEmail" type="text" dir="ltr" inputmode="email" autocomplete="username" autocapitalize="off" spellcheck="false" required value="${esc(W.email)}" placeholder="${esc(t("acEmailOrUser"))}" aria-label="${esc(t("acEmailOrUser"))}">${err}
         <button class="wc-go" type="submit">${esc(t("acContinue"))}</button></form>`;
-      if (api && K.passkey.ok()) h += `<button type="button" class="wc-go ac-ghost" data-ac="passkey">${esc(t("acPkIn"))}</button>`;
+      if (api && K.passkey.here()) h += `<button type="button" class="wc-go ac-ghost" data-ac="passkey">${esc(t("acPkIn"))}</button>`;
       if (!W.closable) {
         if (api) h += `<div class="ac-or ac-dt">${esc(t("acOr"))}</div><button type="button" class="wc-go ac-ghost" id="wcGuest">${esc(t("wcNoLogin"))}</button>`;
         else h += `<input class="wc-name" id="wcName" maxlength="30" autocomplete="given-name" placeholder="${esc(t("wcName"))}" aria-label="${esc(t("wcName"))}" value="${esc(jget("lapp:name", ""))}"><button type="button" class="wc-go" id="wcGuest">${esc(t("wcGuest"))}</button>`;
