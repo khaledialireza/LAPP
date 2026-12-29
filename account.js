@@ -118,7 +118,7 @@
   const initial = n => (n || "?").trim().charAt(0).toUpperCase();
   const errText = e => ({
     email: t("acErrEmail"), password: t("acErrPassword"), wrong: t("acErrWrong"), nouser: t("acErrNoUser"), username: t("acErrUsername"), taken: t("acErrTaken"), exists: t("acErrExists"),
-    rate: t("acErrRate"), code: t("acErrCode"), expired: t("acErrExpired"), disabled: t("acErrDisabled"), current: t("acErrCurrent"), billing: t("acErrBilling")
+    rate: t("acErrRate"), code: t("acErrCode"), expired: t("acErrExpired"), disabled: t("acErrDisabled"), current: t("acErrCurrent"), billing: t("acErrBilling"), mail: t("acErrMail")
   })[e.code] || (e.status ? e.message : t("acErrNet"));
   const localWords = () => (jget("lapp:known", []) || []).length;
   const localDays = () => Object.keys(jget("lapp:daily", {}) || {}).length;
@@ -187,9 +187,14 @@
         <button class="wc-go" type="submit">${esc(t("acCreate"))}</button></form><p class="wc-note">${esc(t("acCodeNote"))}</p>`;
     } else if (s === "verify") {
       h += `<div class="ac-big">✉️</div><h3 class="ac-h c">${esc(t("acVerifyT"))}</h3><p class="ac-mu c">${esc(t("acVerifySub", { e: "" }))} <bdi>${esc(W.email)}</bdi></p>
+        <button type="button" class="ac-link" data-ac="newmail">${esc(t("acWrongMail"))}</button>
         <form class="ac-form" data-form="verify" novalidate><input class="ac-in ac-code" id="acCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" dir="ltr" required placeholder="••••••">${err}
         <button class="wc-go" type="submit">${esc(t("acVerify"))}</button></form>
         <button type="button" class="ac-link" data-ac="resend" id="acResend">${esc(t("acResend"))}</button><button type="button" class="ac-link mu" data-ac="later">${esc(t("acLater"))}</button>`;
+    } else if (s === "newmail") {
+      h += `<button type="button" class="ac-back" data-ac="tocode">‹ ${esc(t("acBack"))}</button><h3 class="ac-h">${esc(t("acWrongMail"))}</h3><p class="ac-mu">${esc(t("acNewMailSub"))}</p>
+        <form class="ac-form" data-form="newmail" novalidate><label class="ac-l" for="acNewMail">${esc(t("acEmail"))}</label><input class="ac-in" id="acNewMail" type="email" inputmode="email" autocomplete="email" maxlength="200" dir="ltr" required value="${esc(W.email)}">${err}
+        <button class="wc-go" type="submit">${esc(t("acResend"))}</button></form>`;
     } else if (s === "forgot") {
       h += `${back()}<h3 class="ac-h">${esc(t("acForgotT"))}</h3><p class="ac-mu">${esc(t("acForgotP"))}</p>${mailChip()}
         <form class="ac-form" data-form="forgot" novalidate>${err}<button class="wc-go" type="submit">${esc(t("acSendLink"))}</button></form>`;
@@ -231,7 +236,7 @@
     // everyone who isn't only a learner works in the one management environment
     if (["admin", "manager", "designer"].includes(role) || work) { location.href = "/manage"; return; }
     if (m.user.managed && m.orgs && m.orgs.length) { location.href = `/s/${m.orgs[0].slug}`; return; }
-    if (!m.user.verified) { go("verify"); return; }
+    if (!m.user.verified) { W.email = m.user.email; go("verify"); if (m.sent === false) showErr({ code: "mail" }); return; }
     finish(fresh);
   }
   function finish(fresh) {
@@ -284,6 +289,16 @@
         if (okNext(nx)) { location.href = nx; return; }
         finish(true); return;
       }
+      if (kind === "newmail") {
+        const email = $("#acNewMail").value.trim().toLowerCase();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) throw { code: "email" };
+        const m = await call("POST", "/auth/verify/email", { email });
+        if (m.devCode) console.info("[dev] verification code", m.devCode);
+        setUser(m.user, m.plan, m.orgs);
+        W.email = m.user.email; go("verify");
+        if (m.sent === false) showErr({ code: "mail" }); else { toast(t("acResent")); resendAt = Date.now() + 45e3; }
+        return;
+      }
       if (kind === "forgot") {
         const r = await call("POST", "/auth/forgot", { email: W.email });
         if (r.devToken) console.info("[dev] reset link", `/?reset=${r.devToken}`);
@@ -314,6 +329,8 @@
     if (k === "back") go("email");
     else if (k === "close") close();
     else if (k === "forgot") go("forgot");
+    else if (k === "newmail") go("newmail");
+    else if (k === "tocode") go("verify");
     else if (k === "later") finish(true);
     else if (k === "resend") {
       if (Date.now() < resendAt) return;

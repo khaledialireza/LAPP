@@ -200,12 +200,14 @@ async function sendMail(env, to, { subject, text }) {
   if (!hasEmail(to)) return false;
   if (!env.RESEND_API_KEY) { console.log(`[mail to ${to}] ${subject}\n${text}`); return false; }
   const html = `<div style="font-family:system-ui,sans-serif;font-size:16px;line-height:1.5;max-width:480px">${text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/(https?:\/\/\S+)/g, '<a href="$1">$1</a>').replace(/\n/g, "<br>")}</div>`;
-  const r = await fetch("https://api.resend.com/emails", {
-    method: "POST", headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env.EMAIL_FROM || "LAPP <no-reply@khaledi.eu>", to: [to], subject, text, html })
-  });
-  if (!r.ok) console.error("resend", r.status, await r.text());
-  return r.ok;
+  try {
+    const r = await fetch("https://api.resend.com/emails", {
+      method: "POST", headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from: env.EMAIL_FROM || "LAPP <no-reply@khaledi.eu>", to: [to], subject, text, html })
+    });
+    if (!r.ok) console.error("resend", r.status, await r.text());
+    return r.ok;
+  } catch (e) { console.error("resend", e); return false; }   // the provider is unreachable: not sent, never a broken request
 }
 async function newCode(env, user, kind, ttl) {
   await env.DB.prepare("UPDATE codes SET used = 1 WHERE user_id = ? AND kind = ? AND used = 0").bind(user.id, kind).run();
@@ -214,10 +216,11 @@ async function newCode(env, user, kind, ttl) {
   await env.DB.prepare("INSERT INTO codes (user_id, kind, code_hash, expires) VALUES (?, ?, ?, ?)").bind(user.id, kind, await sha(code), now() + ttl).run();
   return code;
 }
+// sent: false → the page says so instead of letting the person wait for a code
 async function sendVerify(env, user) {
   const code = await newCode(env, user, "verify");
-  await sendMail(env, user.email, T.verify(code));
-  return env.DEV === "1" ? { devCode: code } : {};
+  const sent = await sendMail(env, user.email, T.verify(code));
+  return env.DEV === "1" ? { sent: true, devCode: code } : { sent };
 }
 
 /* ================= API ================= */
@@ -500,7 +503,28 @@ Windows: ${wins.map(w => `${w.id} = ${w.label}`).join("; ")}`;
     const u = await need(req, env);
     if (u.verified) return json({ ok: true });
     await limit(env, `resend:${u.id}`, 5, 3600e3);
-    return json({ ok: true, ...(await sendVerify(env, u)) });
+    const r = await sendVerify(env, u);
+    if (!r.sent) throw fail("the e-mail could not be sent — try again later", 502, { code: "mail" });
+    return json({ ok: true, ...r });
+  }
+
+  // a mistyped e-mail, corrected before it is verified; the code goes to the new address
+  if (p === "/auth/verify/email" && M === "POST") {
+    const u = await need(req, env);
+    if (u.verified || u.managed_by) throw fail("this e-mail cannot be changed here", 403);
+    const e = cleanEmail((await body(req)).email);
+    if (!EMAIL.test(e)) throw fail("enter a valid e-mail", 400, { code: "email" });
+    await limit(env, `resend:${u.id}`, 5, 3600e3);
+    if (await env.DB.prepare("SELECT 1 FROM users WHERE email = ? AND id != ?").bind(e, u.id).first()) throw fail("this e-mail already has an account", 409, { code: "exists" });
+    // codes and reset links that went to the old address must never prove the new one
+    await env.DB.batch([
+      env.DB.prepare("UPDATE codes SET used = 1 WHERE user_id = ? AND used = 0").bind(u.id),
+      env.DB.prepare("UPDATE users SET email = ? WHERE id = ? AND verified = 0").bind(e, u.id)
+    ]);
+    const n = await env.DB.prepare("SELECT * FROM users WHERE id = ?").bind(u.id).first();
+    if (n.email !== e) throw fail("this e-mail cannot be changed here", 403);   // verified in the meantime
+    await logA(env, req, u.id, "account", "e-mail corrected before it was verified");
+    return json({ ...(await me(env, req, n)), ...(await sendVerify(env, n)) });
   }
 
   if (p === "/auth/password" && M === "POST") {
@@ -610,7 +634,7 @@ async function promote(env, u) {
 /* ================= pages for staff ================= */
 // every page of the panels starts with the same head: the shared kit, the language, icons, theme, pointer,
 // the form controls and the window bridge. One asset version (ASSET_V, set by tools/bump.js) for all of them.
-const ASSET_V = "mwcxxeww";
+const ASSET_V = "my8lwjun";
 const HEAD = `<meta charset="utf-8"><meta name="brand" content="${BRAND.name}" data-letter="${BRAND.letter}"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><link rel="icon" href="/ui/kx5.svg?v=${ASSET_V}" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ui/kit.css?v=${ASSET_V}">
